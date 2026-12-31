@@ -1,0 +1,10 @@
+# Pin text outputs to LF on every OS
+*.md text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+# Self-contained HTML reports (3 MB and 2 MB): keep them out of GitHub language stats
+outputs/report.html linguist-generated
+outputs/report_simple.html linguist-generated
+# Images are binary
+*.png binary
+*.npy binary

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below."
+title: "Does multi-task training help brain-MRI tumour models generalise to an unseen plane? Classifier vs U-Net vs joint model on BRISC 2025"
+authors:
+  - alias: ra4ok419
+repository-code: "https://github.com/ra4ok419/brisc2025-mri-analysis"
+license: MIT
+date-released: 2026-12-31

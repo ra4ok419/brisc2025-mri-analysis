@@ -1,13 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+# data (not in the repo, see DATA_SOURCE.md)
 archive.zip
 data_clean/
 data_preproc/
-.venv/
-.pytest_cache/
-__pycache__/
-*.pyc
-runs/**/*.pt
-runs/_cache/
-runs/_bench/
-runs/_review/
-runs/*.pid
-.env
+# model checkpoints and scratch
+*.pt
+outputs/runs/_cache/
+outputs/runs/_bench/
+outputs/runs/_review/
+outputs/runs/*.pid
+outputs/12_plot_cache.npz
