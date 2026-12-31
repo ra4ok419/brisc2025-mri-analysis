@@ -1,0 +1,78 @@
+{
+  "tumor_vs_no_tumor_threshold": 0.002248182892799368,
+  "n_val": 678,
+  "n_test": 313,
+  "val": {
+    "macro_f1": 0.9928059751686678,
+    "recall_glioma": 0.9867549668874173,
+    "recall_meningioma": 1.0,
+    "recall_pituitary": 0.9854368932038835,
+    "recall_no_tumor": 1.0,
+    "auroc_ovr_macro": 0.9996314519340493,
+    "auroc_tumor_vs_no_tumor": 0.9998672331386087,
+    "tumor_sens_at_thr": 0.9981412639405205,
+    "tumor_spec_at_thr": 0.95
+  },
+  "test": {
+    "macro_f1": 0.5852858617457157,
+    "recall_glioma": 0.7647058823529411,
+    "recall_meningioma": 0.9305555555555556,
+    "recall_pituitary": 0.03278688524590164,
+    "recall_no_tumor": 1.0,
+    "auroc_ovr_macro": 0.8805537665192045,
+    "auroc_tumor_vs_no_tumor": 0.997786211258697,
+    "tumor_sens_at_thr": 0.996415770609319,
+    "tumor_spec_at_thr": 0.6470588235294118
+  },
+  "test_ci95": {
+    "macro_f1": [
+      0.5493504172575148,
+      0.6178049004905154
+    ],
+    "recall_glioma": [
+      0.6766718913270637,
+      0.8539253048780487
+    ],
+    "recall_meningioma": [
+      0.8630397727272727,
+      0.9841355846774194
+    ],
+    "recall_pituitary": [
+      0.0078125,
+      0.06967138523761375
+    ],
+    "recall_no_tumor": [
+      1.0,
+      1.0
+    ],
+    "auroc_ovr_macro": [
+      0.8536917102288026,
+      0.9043512282051394
+    ],
+    "auroc_tumor_vs_no_tumor": [
+      0.9940996757605821,
+      1.0
+    ],
+    "tumor_sens_at_thr": [
+      0.9888233458177278,
+      1.0
+    ],
+    "tumor_spec_at_thr": [
+      0.4834920634920635,
+      0.7948717948717948
+    ]
+  },
+  "test_by_plane": {
+    "axial": {
+      "macro_f1": 0.5852858617457157,
+      "recall_glioma": 0.7647058823529411,
+      "recall_meningioma": 0.9305555555555556,
+      "recall_pituitary": 0.03278688524590164,
+      "recall_no_tumor": 1.0,
+      "auroc_ovr_macro": 0.8805537665192045,
+      "auroc_tumor_vs_no_tumor": 0.997786211258697,
+      "tumor_sens_at_thr": 0.996415770609319,
+      "tumor_spec_at_thr": 0.6470588235294118
+    }
+  }
+}

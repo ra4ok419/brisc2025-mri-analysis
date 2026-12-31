@@ -1,0 +1,32 @@
+{
+  "model": "A",
+  "fold": 0,
+  "planes": [
+    "axial",
+    "coronal"
+  ],
+  "seed": 2,
+  "epochs": 30,
+  "img_size": 512,
+  "batch_size": 8,
+  "lr": 0.0003,
+  "wd": 0.0001,
+  "lam": 1.0,
+  "flips": false,
+  "no_pretrained": false,
+  "no_amp": false,
+  "workers": 4,
+  "data": "data_clean",
+  "out": "runs",
+  "n_boot": 500,
+  "resume": true,
+  "force": false,
+  "train_planes": [
+    "axial",
+    "coronal"
+  ],
+  "tag": "lopo-sagittal",
+  "n_train": 2441,
+  "n_val": 611,
+  "n_test": 281
+}

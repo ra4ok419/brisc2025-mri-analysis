@@ -1,0 +1,78 @@
+{
+  "tumor_vs_no_tumor_threshold": 0.009311172366142213,
+  "n_val": 678,
+  "n_test": 313,
+  "val": {
+    "macro_f1": 0.9926714646817619,
+    "recall_glioma": 0.9933774834437086,
+    "recall_meningioma": 0.994475138121547,
+    "recall_pituitary": 0.9854368932038835,
+    "recall_no_tumor": 1.0,
+    "auroc_ovr_macro": 0.9996704335199667,
+    "auroc_tumor_vs_no_tumor": 0.999614976101965,
+    "tumor_sens_at_thr": 0.9981412639405205,
+    "tumor_spec_at_thr": 0.95
+  },
+  "test": {
+    "macro_f1": 0.5721304202684658,
+    "recall_glioma": 0.8117647058823529,
+    "recall_meningioma": 0.9305555555555556,
+    "recall_pituitary": 0.01639344262295082,
+    "recall_no_tumor": 0.9117647058823529,
+    "auroc_ovr_macro": 0.8564779812212714,
+    "auroc_tumor_vs_no_tumor": 0.998629559350622,
+    "tumor_sens_at_thr": 1.0,
+    "tumor_spec_at_thr": 0.5588235294117647
+  },
+  "test_ci95": {
+    "macro_f1": [
+      0.5354521034787589,
+      0.6051818376126341
+    ],
+    "recall_glioma": [
+      0.7201857629041406,
+      0.894468085106383
+    ],
+    "recall_meningioma": [
+      0.8619951923076924,
+      0.984375
+    ],
+    "recall_pituitary": [
+      0.0,
+      0.04350045372050815
+    ],
+    "recall_no_tumor": [
+      0.8,
+      1.0
+    ],
+    "auroc_ovr_macro": [
+      0.8329251823043198,
+      0.8817680501959962
+    ],
+    "auroc_tumor_vs_no_tumor": [
+      0.9960744299308477,
+      1.0
+    ],
+    "tumor_sens_at_thr": [
+      1.0,
+      1.0
+    ],
+    "tumor_spec_at_thr": [
+      0.3872889305816135,
+      0.7272727272727273
+    ]
+  },
+  "test_by_plane": {
+    "axial": {
+      "macro_f1": 0.5721304202684658,
+      "recall_glioma": 0.8117647058823529,
+      "recall_meningioma": 0.9305555555555556,
+      "recall_pituitary": 0.01639344262295082,
+      "recall_no_tumor": 0.9117647058823529,
+      "auroc_ovr_macro": 0.8564779812212714,
+      "auroc_tumor_vs_no_tumor": 0.998629559350622,
+      "tumor_sens_at_thr": 1.0,
+      "tumor_spec_at_thr": 0.5588235294117647
+    }
+  }
+}

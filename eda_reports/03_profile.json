@@ -1,0 +1,3765 @@
+{
+  "dataset": "BRISC 2025 (archive.zip)",
+  "scope": {
+    "classification_images_analyzed": 6000,
+    "segmentation_images_analyzed": 4793,
+    "segmentation_masks_count_in_zip": 4793,
+    "decode_errors_count": 0,
+    "decode_errors": []
+  },
+  "integrity_and_metadata_checks": {
+    "filename_pattern_convention": "brisc2025_<split>_<index>_<class_code>_<plane_code>_<sequence>.<ext>",
+    "filename_class_codes_observed": {
+      "gl": "glioma",
+      "me": "meningioma",
+      "pi": "pituitary",
+      "no": "no_tumor"
+    },
+    "readme_discrepancy_note": "README.md documents no-tumor code as 'nt', whereas actual filenames and manifest.csv use 'no'.",
+    "plane_encoding_source": "Encoded in both filenames (ax/co/sa) and manifest.csv/manifest.json (plane_code, plane_label).",
+    "folder_vs_filename_class_mismatches": 0,
+    "folder_vs_filename_split_mismatches": 0,
+    "exif_orientation_tag_counts": {
+      "None": 10104,
+      "3": 309,
+      "8": 363,
+      "1": 17
+    },
+    "exif_orientation_non_null_breakdown": [
+      {
+        "task": "classification",
+        "class": "meningioma",
+        "plane": "axial",
+        "orientation": 1,
+        "count": 3
+      },
+      {
+        "task": "classification",
+        "class": "meningioma",
+        "plane": "coronal",
+        "orientation": 1,
+        "count": 2
+      },
+      {
+        "task": "classification",
+        "class": "meningioma",
+        "plane": "sagittal",
+        "orientation": 1,
+        "count": 1
+      },
+      {
+        "task": "classification",
+        "class": "no_tumor",
+        "plane": "coronal",
+        "orientation": 3,
+        "count": 309
+      },
+      {
+        "task": "classification",
+        "class": "no_tumor",
+        "plane": "sagittal",
+        "orientation": 1,
+        "count": 5
+      },
+      {
+        "task": "classification",
+        "class": "no_tumor",
+        "plane": "sagittal",
+        "orientation": 8,
+        "count": 363
+      },
+      {
+        "task": "segmentation",
+        "class": "meningioma",
+        "plane": "axial",
+        "orientation": 1,
+        "count": 3
+      },
+      {
+        "task": "segmentation",
+        "class": "meningioma",
+        "plane": "coronal",
+        "orientation": 1,
+        "count": 2
+      },
+      {
+        "task": "segmentation",
+        "class": "meningioma",
+        "plane": "sagittal",
+        "orientation": 1,
+        "count": 1
+      }
+    ],
+    "manifest_cross_check": {
+      "manifest_present": true,
+      "cls_manifest_matches": 6000,
+      "cls_manifest_missing": 0,
+      "cls_width_height_mismatches": 0,
+      "cls_class_mismatches": 0,
+      "cls_plane_mismatches": 0,
+      "cls_sha256_mismatches": 0,
+      "seg_manifest_matches": 4793,
+      "seg_manifest_missing": 0,
+      "seg_width_height_mismatches": 0,
+      "seg_class_mismatches": 0,
+      "seg_plane_mismatches": 0,
+      "seg_sha256_mismatches": 0
+    },
+    "classification_tumor_vs_segmentation_images_overlap": {
+      "classification_tumor_images": 4793,
+      "segmentation_images": 4793,
+      "matching_split_and_basename": 4793,
+      "byte_identical_sha256": 4793,
+      "classification_tumor_only": 0,
+      "segmentation_only": 0
+    }
+  },
+  "1_class_distribution": {
+    "classification_task": {
+      "train": {
+        "total": 5000,
+        "classes": {
+          "glioma": {
+            "count": 1147,
+            "pct": 22.94
+          },
+          "meningioma": {
+            "count": 1329,
+            "pct": 26.58
+          },
+          "pituitary": {
+            "count": 1457,
+            "pct": 29.14
+          },
+          "no_tumor": {
+            "count": 1067,
+            "pct": 21.34
+          }
+        },
+        "majority_class": {
+          "class": "pituitary",
+          "count": 1457
+        },
+        "minority_class": {
+          "class": "no_tumor",
+          "count": 1067
+        },
+        "imbalance_ratio_max_over_min": 1.3655
+      },
+      "test": {
+        "total": 1000,
+        "classes": {
+          "glioma": {
+            "count": 254,
+            "pct": 25.4
+          },
+          "meningioma": {
+            "count": 306,
+            "pct": 30.6
+          },
+          "pituitary": {
+            "count": 300,
+            "pct": 30.0
+          },
+          "no_tumor": {
+            "count": 140,
+            "pct": 14.0
+          }
+        },
+        "majority_class": {
+          "class": "meningioma",
+          "count": 306
+        },
+        "minority_class": {
+          "class": "no_tumor",
+          "count": 140
+        },
+        "imbalance_ratio_max_over_min": 2.1857
+      },
+      "total": {
+        "total": 6000,
+        "classes": {
+          "glioma": {
+            "count": 1401,
+            "pct": 23.35
+          },
+          "meningioma": {
+            "count": 1635,
+            "pct": 27.25
+          },
+          "pituitary": {
+            "count": 1757,
+            "pct": 29.2833
+          },
+          "no_tumor": {
+            "count": 1207,
+            "pct": 20.1167
+          }
+        },
+        "majority_class": {
+          "class": "pituitary",
+          "count": 1757
+        },
+        "minority_class": {
+          "class": "no_tumor",
+          "count": 1207
+        },
+        "imbalance_ratio_max_over_min": 1.4557
+      }
+    },
+    "segmentation_task_images": {
+      "note": "Segmentation task includes tumor-bearing slices only (no_tumor count = 0).",
+      "train": {
+        "total": 3933,
+        "classes": {
+          "glioma": {
+            "count": 1147,
+            "pct": 29.1635
+          },
+          "meningioma": {
+            "count": 1329,
+            "pct": 33.791
+          },
+          "pituitary": {
+            "count": 1457,
+            "pct": 37.0455
+          },
+          "no_tumor": {
+            "count": 0,
+            "pct": 0.0
+          }
+        },
+        "majority_class": {
+          "class": "pituitary",
+          "count": 1457
+        },
+        "minority_class": {
+          "class": "glioma",
+          "count": 1147
+        },
+        "imbalance_ratio_max_over_min": 1.2703
+      },
+      "test": {
+        "total": 860,
+        "classes": {
+          "glioma": {
+            "count": 254,
+            "pct": 29.5349
+          },
+          "meningioma": {
+            "count": 306,
+            "pct": 35.5814
+          },
+          "pituitary": {
+            "count": 300,
+            "pct": 34.8837
+          },
+          "no_tumor": {
+            "count": 0,
+            "pct": 0.0
+          }
+        },
+        "majority_class": {
+          "class": "meningioma",
+          "count": 306
+        },
+        "minority_class": {
+          "class": "glioma",
+          "count": 254
+        },
+        "imbalance_ratio_max_over_min": 1.2047
+      },
+      "total": {
+        "total": 4793,
+        "classes": {
+          "glioma": {
+            "count": 1401,
+            "pct": 29.2301
+          },
+          "meningioma": {
+            "count": 1635,
+            "pct": 34.1122
+          },
+          "pituitary": {
+            "count": 1757,
+            "pct": 36.6576
+          },
+          "no_tumor": {
+            "count": 0,
+            "pct": 0.0
+          }
+        },
+        "majority_class": {
+          "class": "pituitary",
+          "count": 1757
+        },
+        "minority_class": {
+          "class": "glioma",
+          "count": 1401
+        },
+        "imbalance_ratio_max_over_min": 1.2541
+      }
+    }
+  },
+  "2_anatomical_plane_distribution": {
+    "encoded_in_filenames": true,
+    "encoded_in_manifest": true,
+    "classification_task": {
+      "train": {
+        "total": 5000,
+        "overall": {
+          "axial": {
+            "count": 1595,
+            "pct": 31.9
+          },
+          "coronal": {
+            "count": 1676,
+            "pct": 33.52
+          },
+          "sagittal": {
+            "count": 1729,
+            "pct": 34.58
+          }
+        },
+        "by_class": {
+          "glioma": {
+            "total": 1147,
+            "planes": {
+              "axial": {
+                "count": 394,
+                "pct_within_class": 34.3505
+              },
+              "coronal": {
+                "count": 430,
+                "pct_within_class": 37.4891
+              },
+              "sagittal": {
+                "count": 323,
+                "pct_within_class": 28.1604
+              }
+            }
+          },
+          "meningioma": {
+            "total": 1329,
+            "planes": {
+              "axial": {
+                "count": 423,
+                "pct_within_class": 31.8284
+              },
+              "coronal": {
+                "count": 426,
+                "pct_within_class": 32.0542
+              },
+              "sagittal": {
+                "count": 480,
+                "pct_within_class": 36.1174
+              }
+            }
+          },
+          "pituitary": {
+            "total": 1457,
+            "planes": {
+              "axial": {
+                "count": 426,
+                "pct_within_class": 29.2382
+              },
+              "coronal": {
+                "count": 510,
+                "pct_within_class": 35.0034
+              },
+              "sagittal": {
+                "count": 521,
+                "pct_within_class": 35.7584
+              }
+            }
+          },
+          "no_tumor": {
+            "total": 1067,
+            "planes": {
+              "axial": {
+                "count": 352,
+                "pct_within_class": 32.9897
+              },
+              "coronal": {
+                "count": 310,
+                "pct_within_class": 29.0534
+              },
+              "sagittal": {
+                "count": 405,
+                "pct_within_class": 37.9569
+              }
+            }
+          }
+        }
+      },
+      "test": {
+        "total": 1000,
+        "overall": {
+          "axial": {
+            "count": 398,
+            "pct": 39.8
+          },
+          "coronal": {
+            "count": 305,
+            "pct": 30.5
+          },
+          "sagittal": {
+            "count": 297,
+            "pct": 29.7
+          }
+        },
+        "by_class": {
+          "glioma": {
+            "total": 254,
+            "planes": {
+              "axial": {
+                "count": 85,
+                "pct_within_class": 33.4646
+              },
+              "coronal": {
+                "count": 81,
+                "pct_within_class": 31.8898
+              },
+              "sagittal": {
+                "count": 88,
+                "pct_within_class": 34.6457
+              }
+            }
+          },
+          "meningioma": {
+            "total": 306,
+            "planes": {
+              "axial": {
+                "count": 137,
+                "pct_within_class": 44.7712
+              },
+              "coronal": {
+                "count": 86,
+                "pct_within_class": 28.1046
+              },
+              "sagittal": {
+                "count": 83,
+                "pct_within_class": 27.1242
+              }
+            }
+          },
+          "pituitary": {
+            "total": 300,
+            "planes": {
+              "axial": {
+                "count": 124,
+                "pct_within_class": 41.3333
+              },
+              "coronal": {
+                "count": 90,
+                "pct_within_class": 30.0
+              },
+              "sagittal": {
+                "count": 86,
+                "pct_within_class": 28.6667
+              }
+            }
+          },
+          "no_tumor": {
+            "total": 140,
+            "planes": {
+              "axial": {
+                "count": 52,
+                "pct_within_class": 37.1429
+              },
+              "coronal": {
+                "count": 48,
+                "pct_within_class": 34.2857
+              },
+              "sagittal": {
+                "count": 40,
+                "pct_within_class": 28.5714
+              }
+            }
+          }
+        }
+      },
+      "total": {
+        "total": 6000,
+        "overall": {
+          "axial": {
+            "count": 1993,
+            "pct": 33.2167
+          },
+          "coronal": {
+            "count": 1981,
+            "pct": 33.0167
+          },
+          "sagittal": {
+            "count": 2026,
+            "pct": 33.7667
+          }
+        },
+        "by_class": {
+          "glioma": {
+            "total": 1401,
+            "planes": {
+              "axial": {
+                "count": 479,
+                "pct_within_class": 34.1899
+              },
+              "coronal": {
+                "count": 511,
+                "pct_within_class": 36.4739
+              },
+              "sagittal": {
+                "count": 411,
+                "pct_within_class": 29.3362
+              }
+            }
+          },
+          "meningioma": {
+            "total": 1635,
+            "planes": {
+              "axial": {
+                "count": 560,
+                "pct_within_class": 34.2508
+              },
+              "coronal": {
+                "count": 512,
+                "pct_within_class": 31.315
+              },
+              "sagittal": {
+                "count": 563,
+                "pct_within_class": 34.4343
+              }
+            }
+          },
+          "pituitary": {
+            "total": 1757,
+            "planes": {
+              "axial": {
+                "count": 550,
+                "pct_within_class": 31.3034
+              },
+              "coronal": {
+                "count": 600,
+                "pct_within_class": 34.1491
+              },
+              "sagittal": {
+                "count": 607,
+                "pct_within_class": 34.5475
+              }
+            }
+          },
+          "no_tumor": {
+            "total": 1207,
+            "planes": {
+              "axial": {
+                "count": 404,
+                "pct_within_class": 33.4714
+              },
+              "coronal": {
+                "count": 358,
+                "pct_within_class": 29.6603
+              },
+              "sagittal": {
+                "count": 445,
+                "pct_within_class": 36.8683
+              }
+            }
+          }
+        }
+      }
+    },
+    "segmentation_task_images": {
+      "train": {
+        "total": 3933,
+        "overall": {
+          "axial": {
+            "count": 1243,
+            "pct": 31.6044
+          },
+          "coronal": {
+            "count": 1366,
+            "pct": 34.7318
+          },
+          "sagittal": {
+            "count": 1324,
+            "pct": 33.6639
+          }
+        },
+        "by_class": {
+          "glioma": {
+            "total": 1147,
+            "planes": {
+              "axial": {
+                "count": 394,
+                "pct_within_class": 34.3505
+              },
+              "coronal": {
+                "count": 430,
+                "pct_within_class": 37.4891
+              },
+              "sagittal": {
+                "count": 323,
+                "pct_within_class": 28.1604
+              }
+            }
+          },
+          "meningioma": {
+            "total": 1329,
+            "planes": {
+              "axial": {
+                "count": 423,
+                "pct_within_class": 31.8284
+              },
+              "coronal": {
+                "count": 426,
+                "pct_within_class": 32.0542
+              },
+              "sagittal": {
+                "count": 480,
+                "pct_within_class": 36.1174
+              }
+            }
+          },
+          "pituitary": {
+            "total": 1457,
+            "planes": {
+              "axial": {
+                "count": 426,
+                "pct_within_class": 29.2382
+              },
+              "coronal": {
+                "count": 510,
+                "pct_within_class": 35.0034
+              },
+              "sagittal": {
+                "count": 521,
+                "pct_within_class": 35.7584
+              }
+            }
+          }
+        }
+      },
+      "test": {
+        "total": 860,
+        "overall": {
+          "axial": {
+            "count": 346,
+            "pct": 40.2326
+          },
+          "coronal": {
+            "count": 257,
+            "pct": 29.8837
+          },
+          "sagittal": {
+            "count": 257,
+            "pct": 29.8837
+          }
+        },
+        "by_class": {
+          "glioma": {
+            "total": 254,
+            "planes": {
+              "axial": {
+                "count": 85,
+                "pct_within_class": 33.4646
+              },
+              "coronal": {
+                "count": 81,
+                "pct_within_class": 31.8898
+              },
+              "sagittal": {
+                "count": 88,
+                "pct_within_class": 34.6457
+              }
+            }
+          },
+          "meningioma": {
+            "total": 306,
+            "planes": {
+              "axial": {
+                "count": 137,
+                "pct_within_class": 44.7712
+              },
+              "coronal": {
+                "count": 86,
+                "pct_within_class": 28.1046
+              },
+              "sagittal": {
+                "count": 83,
+                "pct_within_class": 27.1242
+              }
+            }
+          },
+          "pituitary": {
+            "total": 300,
+            "planes": {
+              "axial": {
+                "count": 124,
+                "pct_within_class": 41.3333
+              },
+              "coronal": {
+                "count": 90,
+                "pct_within_class": 30.0
+              },
+              "sagittal": {
+                "count": 86,
+                "pct_within_class": 28.6667
+              }
+            }
+          }
+        }
+      },
+      "total": {
+        "total": 4793,
+        "overall": {
+          "axial": {
+            "count": 1589,
+            "pct": 33.1525
+          },
+          "coronal": {
+            "count": 1623,
+            "pct": 33.8619
+          },
+          "sagittal": {
+            "count": 1581,
+            "pct": 32.9856
+          }
+        },
+        "by_class": {
+          "glioma": {
+            "total": 1401,
+            "planes": {
+              "axial": {
+                "count": 479,
+                "pct_within_class": 34.1899
+              },
+              "coronal": {
+                "count": 511,
+                "pct_within_class": 36.4739
+              },
+              "sagittal": {
+                "count": 411,
+                "pct_within_class": 29.3362
+              }
+            }
+          },
+          "meningioma": {
+            "total": 1635,
+            "planes": {
+              "axial": {
+                "count": 560,
+                "pct_within_class": 34.2508
+              },
+              "coronal": {
+                "count": 512,
+                "pct_within_class": 31.315
+              },
+              "sagittal": {
+                "count": 563,
+                "pct_within_class": 34.4343
+              }
+            }
+          },
+          "pituitary": {
+            "total": 1757,
+            "planes": {
+              "axial": {
+                "count": 550,
+                "pct_within_class": 31.3034
+              },
+              "coronal": {
+                "count": 600,
+                "pct_within_class": 34.1491
+              },
+              "sagittal": {
+                "count": 607,
+                "pct_within_class": 34.5475
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "3_image_resolutions": {
+    "classification_task": {
+      "total": {
+        "image_count": 6000,
+        "unique_resolutions": 183,
+        "width": {
+          "min": 174,
+          "max": 1365,
+          "median": 512.0,
+          "mean": 472.57,
+          "p5": 216.0,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "height": {
+          "min": 195,
+          "max": 1427,
+          "median": 512.0,
+          "mean": 483.88,
+          "p5": 369.0,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "aspect_ratio_w_over_h": {
+          "count": 6000,
+          "min": 0.5067750677506775,
+          "p5": 0.5853658536585366,
+          "p25": 1.0,
+          "median": 1.0,
+          "mean": 0.9693,
+          "std": 0.1102,
+          "p75": 1.0,
+          "p95": 1.0,
+          "max": 1.6102564102564103
+        },
+        "orientation_counts": {
+          "square_w_eq_h": {
+            "count": 5341,
+            "pct": 89.0167
+          },
+          "landscape_w_gt_h": {
+            "count": 70,
+            "pct": 1.1667
+          },
+          "portrait_h_gt_w": {
+            "count": 589,
+            "pct": 9.8167
+          }
+        },
+        "top_10_resolutions": [
+          {
+            "resolution": "512x512",
+            "width": 512,
+            "height": 512,
+            "count": 4881,
+            "pct": 81.35
+          },
+          {
+            "resolution": "369x369",
+            "width": 369,
+            "height": 369,
+            "count": 363,
+            "pct": 6.05
+          },
+          {
+            "resolution": "216x369",
+            "width": 216,
+            "height": 369,
+            "count": 354,
+            "pct": 5.9
+          },
+          {
+            "resolution": "256x256",
+            "width": 256,
+            "height": 256,
+            "count": 32,
+            "pct": 0.5333
+          },
+          {
+            "resolution": "187x369",
+            "width": 187,
+            "height": 369,
+            "count": 21,
+            "pct": 0.35
+          },
+          {
+            "resolution": "225x225",
+            "width": 225,
+            "height": 225,
+            "count": 20,
+            "pct": 0.3333
+          },
+          {
+            "resolution": "202x369",
+            "width": 202,
+            "height": 369,
+            "count": 19,
+            "pct": 0.3167
+          },
+          {
+            "resolution": "210x369",
+            "width": 210,
+            "height": 369,
+            "count": 12,
+            "pct": 0.2
+          },
+          {
+            "resolution": "236x236",
+            "width": 236,
+            "height": 236,
+            "count": 11,
+            "pct": 0.1833
+          },
+          {
+            "resolution": "442x442",
+            "width": 442,
+            "height": 442,
+            "count": 10,
+            "pct": 0.1667
+          }
+        ]
+      },
+      "train": {
+        "image_count": 5000,
+        "unique_resolutions": 167,
+        "width": {
+          "min": 180,
+          "max": 1365,
+          "median": 512.0,
+          "mean": 475.11,
+          "p5": 216.0,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "height": {
+          "min": 202,
+          "max": 1427,
+          "median": 512.0,
+          "mean": 485.89,
+          "p5": 369.0,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "aspect_ratio_w_over_h": {
+          "count": 5000,
+          "min": 0.5067750677506775,
+          "p5": 0.5853658536585366,
+          "p25": 1.0,
+          "median": 1.0,
+          "mean": 0.9708,
+          "std": 0.108,
+          "p75": 1.0,
+          "p95": 1.0,
+          "max": 1.5909090909090908
+        },
+        "orientation_counts": {
+          "square_w_eq_h": {
+            "count": 4517,
+            "pct": 90.34
+          },
+          "landscape_w_gt_h": {
+            "count": 47,
+            "pct": 0.94
+          },
+          "portrait_h_gt_w": {
+            "count": 436,
+            "pct": 8.72
+          }
+        },
+        "top_10_resolutions": [
+          {
+            "resolution": "512x512",
+            "width": 512,
+            "height": 512,
+            "count": 4120,
+            "pct": 82.4
+          },
+          {
+            "resolution": "369x369",
+            "width": 369,
+            "height": 369,
+            "count": 323,
+            "pct": 6.46
+          },
+          {
+            "resolution": "216x369",
+            "width": 216,
+            "height": 369,
+            "count": 277,
+            "pct": 5.54
+          },
+          {
+            "resolution": "256x256",
+            "width": 256,
+            "height": 256,
+            "count": 27,
+            "pct": 0.54
+          },
+          {
+            "resolution": "187x369",
+            "width": 187,
+            "height": 369,
+            "count": 21,
+            "pct": 0.42
+          },
+          {
+            "resolution": "202x369",
+            "width": 202,
+            "height": 369,
+            "count": 19,
+            "pct": 0.38
+          },
+          {
+            "resolution": "225x225",
+            "width": 225,
+            "height": 225,
+            "count": 13,
+            "pct": 0.26
+          },
+          {
+            "resolution": "210x369",
+            "width": 210,
+            "height": 369,
+            "count": 12,
+            "pct": 0.24
+          },
+          {
+            "resolution": "236x236",
+            "width": 236,
+            "height": 236,
+            "count": 11,
+            "pct": 0.22
+          },
+          {
+            "resolution": "442x442",
+            "width": 442,
+            "height": 442,
+            "count": 6,
+            "pct": 0.12
+          }
+        ]
+      },
+      "test": {
+        "image_count": 1000,
+        "unique_resolutions": 101,
+        "width": {
+          "min": 174,
+          "max": 1149,
+          "median": 512.0,
+          "mean": 459.89,
+          "p5": 216.0,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "height": {
+          "min": 195,
+          "max": 1019,
+          "median": 512.0,
+          "mean": 473.82,
+          "p5": 251.95,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "aspect_ratio_w_over_h": {
+          "count": 1000,
+          "min": 0.5853658536585366,
+          "p5": 0.5853658536585366,
+          "p25": 1.0,
+          "median": 1.0,
+          "mean": 0.9617,
+          "std": 0.1205,
+          "p75": 1.0,
+          "p95": 1.0,
+          "max": 1.6102564102564103
+        },
+        "orientation_counts": {
+          "square_w_eq_h": {
+            "count": 824,
+            "pct": 82.4
+          },
+          "landscape_w_gt_h": {
+            "count": 23,
+            "pct": 2.3
+          },
+          "portrait_h_gt_w": {
+            "count": 153,
+            "pct": 15.3
+          }
+        },
+        "top_10_resolutions": [
+          {
+            "resolution": "512x512",
+            "width": 512,
+            "height": 512,
+            "count": 761,
+            "pct": 76.1
+          },
+          {
+            "resolution": "216x369",
+            "width": 216,
+            "height": 369,
+            "count": 77,
+            "pct": 7.7
+          },
+          {
+            "resolution": "369x369",
+            "width": 369,
+            "height": 369,
+            "count": 40,
+            "pct": 4.0
+          },
+          {
+            "resolution": "225x225",
+            "width": 225,
+            "height": 225,
+            "count": 7,
+            "pct": 0.7
+          },
+          {
+            "resolution": "256x256",
+            "width": 256,
+            "height": 256,
+            "count": 5,
+            "pct": 0.5
+          },
+          {
+            "resolution": "442x442",
+            "width": 442,
+            "height": 442,
+            "count": 4,
+            "pct": 0.4
+          },
+          {
+            "resolution": "554x554",
+            "width": 554,
+            "height": 554,
+            "count": 3,
+            "pct": 0.3
+          },
+          {
+            "resolution": "201x251",
+            "width": 201,
+            "height": 251,
+            "count": 3,
+            "pct": 0.3
+          },
+          {
+            "resolution": "210x240",
+            "width": 210,
+            "height": 240,
+            "count": 3,
+            "pct": 0.3
+          },
+          {
+            "resolution": "228x221",
+            "width": 228,
+            "height": 221,
+            "count": 2,
+            "pct": 0.2
+          }
+        ]
+      },
+      "by_class": {
+        "glioma": {
+          "image_count": 1401,
+          "unique_resolutions": 1,
+          "width": {
+            "min": 512,
+            "max": 512,
+            "median": 512.0,
+            "mean": 512.0,
+            "p5": 512.0,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "height": {
+            "min": 512,
+            "max": 512,
+            "median": 512.0,
+            "mean": 512.0,
+            "p5": 512.0,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "aspect_ratio_w_over_h": {
+            "count": 1401,
+            "min": 1.0,
+            "p5": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "std": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 1.0
+          },
+          "orientation_counts": {
+            "square_w_eq_h": {
+              "count": 1401,
+              "pct": 100.0
+            },
+            "landscape_w_gt_h": {
+              "count": 0,
+              "pct": 0.0
+            },
+            "portrait_h_gt_w": {
+              "count": 0,
+              "pct": 0.0
+            }
+          },
+          "top_10_resolutions": [
+            {
+              "resolution": "512x512",
+              "width": 512,
+              "height": 512,
+              "count": 1401,
+              "pct": 100.0
+            }
+          ]
+        },
+        "meningioma": {
+          "image_count": 1635,
+          "unique_resolutions": 127,
+          "width": {
+            "min": 174,
+            "max": 1275,
+            "median": 512.0,
+            "mean": 484.12,
+            "p5": 226.0,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "height": {
+            "min": 195,
+            "max": 1427,
+            "median": 512.0,
+            "mean": 486.9,
+            "p5": 244.4,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "aspect_ratio_w_over_h": {
+            "count": 1635,
+            "min": 0.7281553398058253,
+            "p5": 0.8870757787075778,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 0.9922,
+            "std": 0.0603,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 1.6102564102564103
+          },
+          "orientation_counts": {
+            "square_w_eq_h": {
+              "count": 1426,
+              "pct": 87.2171
+            },
+            "landscape_w_gt_h": {
+              "count": 49,
+              "pct": 2.9969
+            },
+            "portrait_h_gt_w": {
+              "count": 160,
+              "pct": 9.7859
+            }
+          },
+          "top_10_resolutions": [
+            {
+              "resolution": "512x512",
+              "width": 512,
+              "height": 512,
+              "count": 1389,
+              "pct": 84.9541
+            },
+            {
+              "resolution": "225x225",
+              "width": 225,
+              "height": 225,
+              "count": 15,
+              "pct": 0.9174
+            },
+            {
+              "resolution": "442x442",
+              "width": 442,
+              "height": 442,
+              "count": 7,
+              "pct": 0.4281
+            },
+            {
+              "resolution": "455x500",
+              "width": 455,
+              "height": 500,
+              "count": 5,
+              "pct": 0.3058
+            },
+            {
+              "resolution": "554x554",
+              "width": 554,
+              "height": 554,
+              "count": 5,
+              "pct": 0.3058
+            },
+            {
+              "resolution": "201x251",
+              "width": 201,
+              "height": 251,
+              "count": 5,
+              "pct": 0.3058
+            },
+            {
+              "resolution": "200x223",
+              "width": 200,
+              "height": 223,
+              "count": 4,
+              "pct": 0.2446
+            },
+            {
+              "resolution": "212x237",
+              "width": 212,
+              "height": 237,
+              "count": 4,
+              "pct": 0.2446
+            },
+            {
+              "resolution": "210x240",
+              "width": 210,
+              "height": 240,
+              "count": 4,
+              "pct": 0.2446
+            },
+            {
+              "resolution": "341x395",
+              "width": 341,
+              "height": 395,
+              "count": 4,
+              "pct": 0.2446
+            }
+          ]
+        },
+        "pituitary": {
+          "image_count": 1757,
+          "unique_resolutions": 16,
+          "width": {
+            "min": 201,
+            "max": 1365,
+            "median": 512.0,
+            "mean": 508.91,
+            "p5": 512.0,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "height": {
+            "min": 202,
+            "max": 1365,
+            "median": 512.0,
+            "mean": 508.89,
+            "p5": 512.0,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "aspect_ratio_w_over_h": {
+            "count": 1757,
+            "min": 0.7984496124031008,
+            "p5": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "std": 0.0076,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 1.214574898785425
+          },
+          "orientation_counts": {
+            "square_w_eq_h": {
+              "count": 1750,
+              "pct": 99.6016
+            },
+            "landscape_w_gt_h": {
+              "count": 4,
+              "pct": 0.2277
+            },
+            "portrait_h_gt_w": {
+              "count": 3,
+              "pct": 0.1707
+            }
+          },
+          "top_10_resolutions": [
+            {
+              "resolution": "512x512",
+              "width": 512,
+              "height": 512,
+              "count": 1714,
+              "pct": 97.5526
+            },
+            {
+              "resolution": "256x256",
+              "width": 256,
+              "height": 256,
+              "count": 28,
+              "pct": 1.5936
+            },
+            {
+              "resolution": "474x474",
+              "width": 474,
+              "height": 474,
+              "count": 2,
+              "pct": 0.1138
+            },
+            {
+              "resolution": "360x378",
+              "width": 360,
+              "height": 378,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "470x432",
+              "width": 470,
+              "height": 432,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "400x400",
+              "width": 400,
+              "height": 400,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "685x681",
+              "width": 685,
+              "height": 681,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "202x202",
+              "width": 202,
+              "height": 202,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "1280x1280",
+              "width": 1280,
+              "height": 1280,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "721x903",
+              "width": 721,
+              "height": 903,
+              "count": 1,
+              "pct": 0.0569
+            }
+          ]
+        },
+        "no_tumor": {
+          "image_count": 1207,
+          "unique_resolutions": 47,
+          "width": {
+            "min": 187,
+            "max": 1024,
+            "median": 369.0,
+            "mean": 358.25,
+            "p5": 216.0,
+            "p25": 216.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "height": {
+            "min": 210,
+            "max": 1024,
+            "median": 369.0,
+            "mean": 410.74,
+            "p5": 369.0,
+            "p25": 369.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "aspect_ratio_w_over_h": {
+            "count": 1207,
+            "min": 0.5067750677506775,
+            "p5": 0.5853658536585366,
+            "p25": 0.5853658536585366,
+            "median": 1.0,
+            "mean": 0.8578,
+            "std": 0.1994,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 1.1095238095238096
+          },
+          "orientation_counts": {
+            "square_w_eq_h": {
+              "count": 764,
+              "pct": 63.2974
+            },
+            "landscape_w_gt_h": {
+              "count": 17,
+              "pct": 1.4085
+            },
+            "portrait_h_gt_w": {
+              "count": 426,
+              "pct": 35.2941
+            }
+          },
+          "top_10_resolutions": [
+            {
+              "resolution": "512x512",
+              "width": 512,
+              "height": 512,
+              "count": 377,
+              "pct": 31.2345
+            },
+            {
+              "resolution": "369x369",
+              "width": 369,
+              "height": 369,
+              "count": 363,
+              "pct": 30.0746
+            },
+            {
+              "resolution": "216x369",
+              "width": 216,
+              "height": 369,
+              "count": 354,
+              "pct": 29.3289
+            },
+            {
+              "resolution": "187x369",
+              "width": 187,
+              "height": 369,
+              "count": 21,
+              "pct": 1.7399
+            },
+            {
+              "resolution": "202x369",
+              "width": 202,
+              "height": 369,
+              "count": 19,
+              "pct": 1.5742
+            },
+            {
+              "resolution": "210x369",
+              "width": 210,
+              "height": 369,
+              "count": 12,
+              "pct": 0.9942
+            },
+            {
+              "resolution": "236x236",
+              "width": 236,
+              "height": 236,
+              "count": 11,
+              "pct": 0.9114
+            },
+            {
+              "resolution": "225x225",
+              "width": 225,
+              "height": 225,
+              "count": 5,
+              "pct": 0.4143
+            },
+            {
+              "resolution": "442x442",
+              "width": 442,
+              "height": 442,
+              "count": 2,
+              "pct": 0.1657
+            },
+            {
+              "resolution": "233x218",
+              "width": 233,
+              "height": 218,
+              "count": 2,
+              "pct": 0.1657
+            }
+          ]
+        }
+      }
+    },
+    "segmentation_task_images": {
+      "total": {
+        "image_count": 4793,
+        "unique_resolutions": 140,
+        "width": {
+          "min": 174,
+          "max": 1365,
+          "median": 512.0,
+          "mean": 501.36,
+          "p5": 455.0,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "height": {
+          "min": 195,
+          "max": 1427,
+          "median": 512.0,
+          "mean": 502.3,
+          "p5": 442.0,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "aspect_ratio_w_over_h": {
+          "count": 4793,
+          "min": 0.7281553398058253,
+          "p5": 1.0,
+          "p25": 1.0,
+          "median": 1.0,
+          "mean": 0.9974,
+          "std": 0.0357,
+          "p75": 1.0,
+          "p95": 1.0,
+          "max": 1.6102564102564103
+        },
+        "orientation_counts": {
+          "square_w_eq_h": {
+            "count": 4577,
+            "pct": 95.4934
+          },
+          "landscape_w_gt_h": {
+            "count": 53,
+            "pct": 1.1058
+          },
+          "portrait_h_gt_w": {
+            "count": 163,
+            "pct": 3.4008
+          }
+        },
+        "top_10_resolutions": [
+          {
+            "resolution": "512x512",
+            "width": 512,
+            "height": 512,
+            "count": 4504,
+            "pct": 93.9704
+          },
+          {
+            "resolution": "256x256",
+            "width": 256,
+            "height": 256,
+            "count": 30,
+            "pct": 0.6259
+          },
+          {
+            "resolution": "225x225",
+            "width": 225,
+            "height": 225,
+            "count": 15,
+            "pct": 0.313
+          },
+          {
+            "resolution": "442x442",
+            "width": 442,
+            "height": 442,
+            "count": 8,
+            "pct": 0.1669
+          },
+          {
+            "resolution": "455x500",
+            "width": 455,
+            "height": 500,
+            "count": 5,
+            "pct": 0.1043
+          },
+          {
+            "resolution": "554x554",
+            "width": 554,
+            "height": 554,
+            "count": 5,
+            "pct": 0.1043
+          },
+          {
+            "resolution": "201x251",
+            "width": 201,
+            "height": 251,
+            "count": 5,
+            "pct": 0.1043
+          },
+          {
+            "resolution": "200x223",
+            "width": 200,
+            "height": 223,
+            "count": 4,
+            "pct": 0.0835
+          },
+          {
+            "resolution": "212x237",
+            "width": 212,
+            "height": 237,
+            "count": 4,
+            "pct": 0.0835
+          },
+          {
+            "resolution": "210x240",
+            "width": 210,
+            "height": 240,
+            "count": 4,
+            "pct": 0.0835
+          }
+        ]
+      },
+      "train": {
+        "image_count": 3933,
+        "unique_resolutions": 124,
+        "width": {
+          "min": 180,
+          "max": 1365,
+          "median": 512.0,
+          "mean": 505.03,
+          "p5": 512.0,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "height": {
+          "min": 202,
+          "max": 1427,
+          "median": 512.0,
+          "mean": 505.63,
+          "p5": 512.0,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "aspect_ratio_w_over_h": {
+          "count": 3933,
+          "min": 0.7281553398058253,
+          "p5": 1.0,
+          "p25": 1.0,
+          "median": 1.0,
+          "mean": 0.9984,
+          "std": 0.0294,
+          "p75": 1.0,
+          "p95": 1.0,
+          "max": 1.5909090909090908
+        },
+        "orientation_counts": {
+          "square_w_eq_h": {
+            "count": 3816,
+            "pct": 97.0252
+          },
+          "landscape_w_gt_h": {
+            "count": 30,
+            "pct": 0.7628
+          },
+          "portrait_h_gt_w": {
+            "count": 87,
+            "pct": 2.2121
+          }
+        },
+        "top_10_resolutions": [
+          {
+            "resolution": "512x512",
+            "width": 512,
+            "height": 512,
+            "count": 3766,
+            "pct": 95.7539
+          },
+          {
+            "resolution": "256x256",
+            "width": 256,
+            "height": 256,
+            "count": 25,
+            "pct": 0.6356
+          },
+          {
+            "resolution": "225x225",
+            "width": 225,
+            "height": 225,
+            "count": 8,
+            "pct": 0.2034
+          },
+          {
+            "resolution": "442x442",
+            "width": 442,
+            "height": 442,
+            "count": 4,
+            "pct": 0.1017
+          },
+          {
+            "resolution": "455x500",
+            "width": 455,
+            "height": 500,
+            "count": 3,
+            "pct": 0.0763
+          },
+          {
+            "resolution": "213x237",
+            "width": 213,
+            "height": 237,
+            "count": 2,
+            "pct": 0.0509
+          },
+          {
+            "resolution": "485x510",
+            "width": 485,
+            "height": 510,
+            "count": 2,
+            "pct": 0.0509
+          },
+          {
+            "resolution": "554x554",
+            "width": 554,
+            "height": 554,
+            "count": 2,
+            "pct": 0.0509
+          },
+          {
+            "resolution": "200x223",
+            "width": 200,
+            "height": 223,
+            "count": 2,
+            "pct": 0.0509
+          },
+          {
+            "resolution": "201x251",
+            "width": 201,
+            "height": 251,
+            "count": 2,
+            "pct": 0.0509
+          }
+        ]
+      },
+      "test": {
+        "image_count": 860,
+        "unique_resolutions": 99,
+        "width": {
+          "min": 174,
+          "max": 1149,
+          "median": 512.0,
+          "mean": 484.56,
+          "p5": 227.9,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "height": {
+          "min": 195,
+          "max": 1019,
+          "median": 512.0,
+          "mean": 487.06,
+          "p5": 248.0,
+          "p25": 512.0,
+          "p75": 512.0,
+          "p95": 512.0
+        },
+        "aspect_ratio_w_over_h": {
+          "count": 860,
+          "min": 0.7281553398058253,
+          "p5": 0.8945147679324894,
+          "p25": 1.0,
+          "median": 1.0,
+          "mean": 0.9926,
+          "std": 0.0559,
+          "p75": 1.0,
+          "p95": 1.0,
+          "max": 1.6102564102564103
+        },
+        "orientation_counts": {
+          "square_w_eq_h": {
+            "count": 761,
+            "pct": 88.4884
+          },
+          "landscape_w_gt_h": {
+            "count": 23,
+            "pct": 2.6744
+          },
+          "portrait_h_gt_w": {
+            "count": 76,
+            "pct": 8.8372
+          }
+        },
+        "top_10_resolutions": [
+          {
+            "resolution": "512x512",
+            "width": 512,
+            "height": 512,
+            "count": 738,
+            "pct": 85.814
+          },
+          {
+            "resolution": "225x225",
+            "width": 225,
+            "height": 225,
+            "count": 7,
+            "pct": 0.814
+          },
+          {
+            "resolution": "256x256",
+            "width": 256,
+            "height": 256,
+            "count": 5,
+            "pct": 0.5814
+          },
+          {
+            "resolution": "442x442",
+            "width": 442,
+            "height": 442,
+            "count": 4,
+            "pct": 0.4651
+          },
+          {
+            "resolution": "554x554",
+            "width": 554,
+            "height": 554,
+            "count": 3,
+            "pct": 0.3488
+          },
+          {
+            "resolution": "201x251",
+            "width": 201,
+            "height": 251,
+            "count": 3,
+            "pct": 0.3488
+          },
+          {
+            "resolution": "210x240",
+            "width": 210,
+            "height": 240,
+            "count": 3,
+            "pct": 0.3488
+          },
+          {
+            "resolution": "228x221",
+            "width": 228,
+            "height": 221,
+            "count": 2,
+            "pct": 0.2326
+          },
+          {
+            "resolution": "455x500",
+            "width": 455,
+            "height": 500,
+            "count": 2,
+            "pct": 0.2326
+          },
+          {
+            "resolution": "200x223",
+            "width": 200,
+            "height": 223,
+            "count": 2,
+            "pct": 0.2326
+          }
+        ]
+      },
+      "by_class": {
+        "glioma": {
+          "image_count": 1401,
+          "unique_resolutions": 1,
+          "width": {
+            "min": 512,
+            "max": 512,
+            "median": 512.0,
+            "mean": 512.0,
+            "p5": 512.0,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "height": {
+            "min": 512,
+            "max": 512,
+            "median": 512.0,
+            "mean": 512.0,
+            "p5": 512.0,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "aspect_ratio_w_over_h": {
+            "count": 1401,
+            "min": 1.0,
+            "p5": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "std": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 1.0
+          },
+          "orientation_counts": {
+            "square_w_eq_h": {
+              "count": 1401,
+              "pct": 100.0
+            },
+            "landscape_w_gt_h": {
+              "count": 0,
+              "pct": 0.0
+            },
+            "portrait_h_gt_w": {
+              "count": 0,
+              "pct": 0.0
+            }
+          },
+          "top_10_resolutions": [
+            {
+              "resolution": "512x512",
+              "width": 512,
+              "height": 512,
+              "count": 1401,
+              "pct": 100.0
+            }
+          ]
+        },
+        "meningioma": {
+          "image_count": 1635,
+          "unique_resolutions": 127,
+          "width": {
+            "min": 174,
+            "max": 1275,
+            "median": 512.0,
+            "mean": 484.12,
+            "p5": 226.0,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "height": {
+            "min": 195,
+            "max": 1427,
+            "median": 512.0,
+            "mean": 486.9,
+            "p5": 244.4,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "aspect_ratio_w_over_h": {
+            "count": 1635,
+            "min": 0.7281553398058253,
+            "p5": 0.8870757787075778,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 0.9922,
+            "std": 0.0603,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 1.6102564102564103
+          },
+          "orientation_counts": {
+            "square_w_eq_h": {
+              "count": 1426,
+              "pct": 87.2171
+            },
+            "landscape_w_gt_h": {
+              "count": 49,
+              "pct": 2.9969
+            },
+            "portrait_h_gt_w": {
+              "count": 160,
+              "pct": 9.7859
+            }
+          },
+          "top_10_resolutions": [
+            {
+              "resolution": "512x512",
+              "width": 512,
+              "height": 512,
+              "count": 1389,
+              "pct": 84.9541
+            },
+            {
+              "resolution": "225x225",
+              "width": 225,
+              "height": 225,
+              "count": 15,
+              "pct": 0.9174
+            },
+            {
+              "resolution": "442x442",
+              "width": 442,
+              "height": 442,
+              "count": 7,
+              "pct": 0.4281
+            },
+            {
+              "resolution": "455x500",
+              "width": 455,
+              "height": 500,
+              "count": 5,
+              "pct": 0.3058
+            },
+            {
+              "resolution": "554x554",
+              "width": 554,
+              "height": 554,
+              "count": 5,
+              "pct": 0.3058
+            },
+            {
+              "resolution": "201x251",
+              "width": 201,
+              "height": 251,
+              "count": 5,
+              "pct": 0.3058
+            },
+            {
+              "resolution": "200x223",
+              "width": 200,
+              "height": 223,
+              "count": 4,
+              "pct": 0.2446
+            },
+            {
+              "resolution": "212x237",
+              "width": 212,
+              "height": 237,
+              "count": 4,
+              "pct": 0.2446
+            },
+            {
+              "resolution": "210x240",
+              "width": 210,
+              "height": 240,
+              "count": 4,
+              "pct": 0.2446
+            },
+            {
+              "resolution": "341x395",
+              "width": 341,
+              "height": 395,
+              "count": 4,
+              "pct": 0.2446
+            }
+          ]
+        },
+        "pituitary": {
+          "image_count": 1757,
+          "unique_resolutions": 16,
+          "width": {
+            "min": 201,
+            "max": 1365,
+            "median": 512.0,
+            "mean": 508.91,
+            "p5": 512.0,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "height": {
+            "min": 202,
+            "max": 1365,
+            "median": 512.0,
+            "mean": 508.89,
+            "p5": 512.0,
+            "p25": 512.0,
+            "p75": 512.0,
+            "p95": 512.0
+          },
+          "aspect_ratio_w_over_h": {
+            "count": 1757,
+            "min": 0.7984496124031008,
+            "p5": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "std": 0.0076,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 1.214574898785425
+          },
+          "orientation_counts": {
+            "square_w_eq_h": {
+              "count": 1750,
+              "pct": 99.6016
+            },
+            "landscape_w_gt_h": {
+              "count": 4,
+              "pct": 0.2277
+            },
+            "portrait_h_gt_w": {
+              "count": 3,
+              "pct": 0.1707
+            }
+          },
+          "top_10_resolutions": [
+            {
+              "resolution": "512x512",
+              "width": 512,
+              "height": 512,
+              "count": 1714,
+              "pct": 97.5526
+            },
+            {
+              "resolution": "256x256",
+              "width": 256,
+              "height": 256,
+              "count": 28,
+              "pct": 1.5936
+            },
+            {
+              "resolution": "474x474",
+              "width": 474,
+              "height": 474,
+              "count": 2,
+              "pct": 0.1138
+            },
+            {
+              "resolution": "360x378",
+              "width": 360,
+              "height": 378,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "470x432",
+              "width": 470,
+              "height": 432,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "400x400",
+              "width": 400,
+              "height": 400,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "685x681",
+              "width": 685,
+              "height": 681,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "202x202",
+              "width": 202,
+              "height": 202,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "1280x1280",
+              "width": 1280,
+              "height": 1280,
+              "count": 1,
+              "pct": 0.0569
+            },
+            {
+              "resolution": "721x903",
+              "width": 721,
+              "height": 903,
+              "count": 1,
+              "pct": 0.0569
+            }
+          ]
+        }
+      }
+    }
+  },
+  "4_image_modes_and_channels": {
+    "classification_task": {
+      "total": {
+        "image_count": 6000,
+        "modes": {
+          "L": {
+            "count": 2866,
+            "pct": 47.7667
+          },
+          "RGB": {
+            "count": 3134,
+            "pct": 52.2333
+          }
+        },
+        "formats": {
+          "JPEG": {
+            "count": 6000,
+            "pct": 100.0
+          }
+        },
+        "rgb_pseudo_grayscale_check": {
+          "rgb_total": 3134,
+          "exact_identical_channels_count": 3134,
+          "exact_identical_channels_pct_of_rgb": 100.0,
+          "non_identical_channels_count": 0,
+          "non_identical_channels_pct_of_rgb": 0.0,
+          "max_channel_diff_overall": 0,
+          "max_channel_diff_buckets": {
+            "diff_0_exact_pseudo_grayscale": 3134,
+            "diff_1_to_2": 0,
+            "diff_3_to_5": 0,
+            "diff_6_to_15": 0,
+            "diff_gt_15": 0
+          },
+          "top_non_identical_examples": []
+        }
+      },
+      "train": {
+        "image_count": 5000,
+        "modes": {
+          "L": {
+            "count": 2284,
+            "pct": 45.68
+          },
+          "RGB": {
+            "count": 2716,
+            "pct": 54.32
+          }
+        },
+        "formats": {
+          "JPEG": {
+            "count": 5000,
+            "pct": 100.0
+          }
+        },
+        "rgb_pseudo_grayscale_check": {
+          "rgb_total": 2716,
+          "exact_identical_channels_count": 2716,
+          "exact_identical_channels_pct_of_rgb": 100.0,
+          "non_identical_channels_count": 0,
+          "non_identical_channels_pct_of_rgb": 0.0,
+          "max_channel_diff_overall": 0,
+          "max_channel_diff_buckets": {
+            "diff_0_exact_pseudo_grayscale": 2716,
+            "diff_1_to_2": 0,
+            "diff_3_to_5": 0,
+            "diff_6_to_15": 0,
+            "diff_gt_15": 0
+          },
+          "top_non_identical_examples": []
+        }
+      },
+      "test": {
+        "image_count": 1000,
+        "modes": {
+          "L": {
+            "count": 582,
+            "pct": 58.2
+          },
+          "RGB": {
+            "count": 418,
+            "pct": 41.8
+          }
+        },
+        "formats": {
+          "JPEG": {
+            "count": 1000,
+            "pct": 100.0
+          }
+        },
+        "rgb_pseudo_grayscale_check": {
+          "rgb_total": 418,
+          "exact_identical_channels_count": 418,
+          "exact_identical_channels_pct_of_rgb": 100.0,
+          "non_identical_channels_count": 0,
+          "non_identical_channels_pct_of_rgb": 0.0,
+          "max_channel_diff_overall": 0,
+          "max_channel_diff_buckets": {
+            "diff_0_exact_pseudo_grayscale": 418,
+            "diff_1_to_2": 0,
+            "diff_3_to_5": 0,
+            "diff_6_to_15": 0,
+            "diff_gt_15": 0
+          },
+          "top_non_identical_examples": []
+        }
+      },
+      "by_class": {
+        "glioma": {
+          "image_count": 1401,
+          "modes": {
+            "L": {
+              "count": 1227,
+              "pct": 87.5803
+            },
+            "RGB": {
+              "count": 174,
+              "pct": 12.4197
+            }
+          },
+          "formats": {
+            "JPEG": {
+              "count": 1401,
+              "pct": 100.0
+            }
+          },
+          "rgb_pseudo_grayscale_check": {
+            "rgb_total": 174,
+            "exact_identical_channels_count": 174,
+            "exact_identical_channels_pct_of_rgb": 100.0,
+            "non_identical_channels_count": 0,
+            "non_identical_channels_pct_of_rgb": 0.0,
+            "max_channel_diff_overall": 0,
+            "max_channel_diff_buckets": {
+              "diff_0_exact_pseudo_grayscale": 174,
+              "diff_1_to_2": 0,
+              "diff_3_to_5": 0,
+              "diff_6_to_15": 0,
+              "diff_gt_15": 0
+            },
+            "top_non_identical_examples": []
+          }
+        },
+        "meningioma": {
+          "image_count": 1635,
+          "modes": {
+            "L": {
+              "count": 709,
+              "pct": 43.3639
+            },
+            "RGB": {
+              "count": 926,
+              "pct": 56.6361
+            }
+          },
+          "formats": {
+            "JPEG": {
+              "count": 1635,
+              "pct": 100.0
+            }
+          },
+          "rgb_pseudo_grayscale_check": {
+            "rgb_total": 926,
+            "exact_identical_channels_count": 926,
+            "exact_identical_channels_pct_of_rgb": 100.0,
+            "non_identical_channels_count": 0,
+            "non_identical_channels_pct_of_rgb": 0.0,
+            "max_channel_diff_overall": 0,
+            "max_channel_diff_buckets": {
+              "diff_0_exact_pseudo_grayscale": 926,
+              "diff_1_to_2": 0,
+              "diff_3_to_5": 0,
+              "diff_6_to_15": 0,
+              "diff_gt_15": 0
+            },
+            "top_non_identical_examples": []
+          }
+        },
+        "pituitary": {
+          "image_count": 1757,
+          "modes": {
+            "L": {
+              "count": 930,
+              "pct": 52.9311
+            },
+            "RGB": {
+              "count": 827,
+              "pct": 47.0689
+            }
+          },
+          "formats": {
+            "JPEG": {
+              "count": 1757,
+              "pct": 100.0
+            }
+          },
+          "rgb_pseudo_grayscale_check": {
+            "rgb_total": 827,
+            "exact_identical_channels_count": 827,
+            "exact_identical_channels_pct_of_rgb": 100.0,
+            "non_identical_channels_count": 0,
+            "non_identical_channels_pct_of_rgb": 0.0,
+            "max_channel_diff_overall": 0,
+            "max_channel_diff_buckets": {
+              "diff_0_exact_pseudo_grayscale": 827,
+              "diff_1_to_2": 0,
+              "diff_3_to_5": 0,
+              "diff_6_to_15": 0,
+              "diff_gt_15": 0
+            },
+            "top_non_identical_examples": []
+          }
+        },
+        "no_tumor": {
+          "image_count": 1207,
+          "modes": {
+            "RGB": {
+              "count": 1207,
+              "pct": 100.0
+            }
+          },
+          "formats": {
+            "JPEG": {
+              "count": 1207,
+              "pct": 100.0
+            }
+          },
+          "rgb_pseudo_grayscale_check": {
+            "rgb_total": 1207,
+            "exact_identical_channels_count": 1207,
+            "exact_identical_channels_pct_of_rgb": 100.0,
+            "non_identical_channels_count": 0,
+            "non_identical_channels_pct_of_rgb": 0.0,
+            "max_channel_diff_overall": 0,
+            "max_channel_diff_buckets": {
+              "diff_0_exact_pseudo_grayscale": 1207,
+              "diff_1_to_2": 0,
+              "diff_3_to_5": 0,
+              "diff_6_to_15": 0,
+              "diff_gt_15": 0
+            },
+            "top_non_identical_examples": []
+          }
+        }
+      }
+    },
+    "segmentation_task_images": {
+      "total": {
+        "image_count": 4793,
+        "modes": {
+          "L": {
+            "count": 2866,
+            "pct": 59.7955
+          },
+          "RGB": {
+            "count": 1927,
+            "pct": 40.2045
+          }
+        },
+        "formats": {
+          "JPEG": {
+            "count": 4793,
+            "pct": 100.0
+          }
+        },
+        "rgb_pseudo_grayscale_check": {
+          "rgb_total": 1927,
+          "exact_identical_channels_count": 1927,
+          "exact_identical_channels_pct_of_rgb": 100.0,
+          "non_identical_channels_count": 0,
+          "non_identical_channels_pct_of_rgb": 0.0,
+          "max_channel_diff_overall": 0,
+          "max_channel_diff_buckets": {
+            "diff_0_exact_pseudo_grayscale": 1927,
+            "diff_1_to_2": 0,
+            "diff_3_to_5": 0,
+            "diff_6_to_15": 0,
+            "diff_gt_15": 0
+          },
+          "top_non_identical_examples": []
+        }
+      },
+      "train": {
+        "image_count": 3933,
+        "modes": {
+          "L": {
+            "count": 2284,
+            "pct": 58.0727
+          },
+          "RGB": {
+            "count": 1649,
+            "pct": 41.9273
+          }
+        },
+        "formats": {
+          "JPEG": {
+            "count": 3933,
+            "pct": 100.0
+          }
+        },
+        "rgb_pseudo_grayscale_check": {
+          "rgb_total": 1649,
+          "exact_identical_channels_count": 1649,
+          "exact_identical_channels_pct_of_rgb": 100.0,
+          "non_identical_channels_count": 0,
+          "non_identical_channels_pct_of_rgb": 0.0,
+          "max_channel_diff_overall": 0,
+          "max_channel_diff_buckets": {
+            "diff_0_exact_pseudo_grayscale": 1649,
+            "diff_1_to_2": 0,
+            "diff_3_to_5": 0,
+            "diff_6_to_15": 0,
+            "diff_gt_15": 0
+          },
+          "top_non_identical_examples": []
+        }
+      },
+      "test": {
+        "image_count": 860,
+        "modes": {
+          "L": {
+            "count": 582,
+            "pct": 67.6744
+          },
+          "RGB": {
+            "count": 278,
+            "pct": 32.3256
+          }
+        },
+        "formats": {
+          "JPEG": {
+            "count": 860,
+            "pct": 100.0
+          }
+        },
+        "rgb_pseudo_grayscale_check": {
+          "rgb_total": 278,
+          "exact_identical_channels_count": 278,
+          "exact_identical_channels_pct_of_rgb": 100.0,
+          "non_identical_channels_count": 0,
+          "non_identical_channels_pct_of_rgb": 0.0,
+          "max_channel_diff_overall": 0,
+          "max_channel_diff_buckets": {
+            "diff_0_exact_pseudo_grayscale": 278,
+            "diff_1_to_2": 0,
+            "diff_3_to_5": 0,
+            "diff_6_to_15": 0,
+            "diff_gt_15": 0
+          },
+          "top_non_identical_examples": []
+        }
+      },
+      "by_class": {
+        "glioma": {
+          "image_count": 1401,
+          "modes": {
+            "L": {
+              "count": 1227,
+              "pct": 87.5803
+            },
+            "RGB": {
+              "count": 174,
+              "pct": 12.4197
+            }
+          },
+          "formats": {
+            "JPEG": {
+              "count": 1401,
+              "pct": 100.0
+            }
+          },
+          "rgb_pseudo_grayscale_check": {
+            "rgb_total": 174,
+            "exact_identical_channels_count": 174,
+            "exact_identical_channels_pct_of_rgb": 100.0,
+            "non_identical_channels_count": 0,
+            "non_identical_channels_pct_of_rgb": 0.0,
+            "max_channel_diff_overall": 0,
+            "max_channel_diff_buckets": {
+              "diff_0_exact_pseudo_grayscale": 174,
+              "diff_1_to_2": 0,
+              "diff_3_to_5": 0,
+              "diff_6_to_15": 0,
+              "diff_gt_15": 0
+            },
+            "top_non_identical_examples": []
+          }
+        },
+        "meningioma": {
+          "image_count": 1635,
+          "modes": {
+            "L": {
+              "count": 709,
+              "pct": 43.3639
+            },
+            "RGB": {
+              "count": 926,
+              "pct": 56.6361
+            }
+          },
+          "formats": {
+            "JPEG": {
+              "count": 1635,
+              "pct": 100.0
+            }
+          },
+          "rgb_pseudo_grayscale_check": {
+            "rgb_total": 926,
+            "exact_identical_channels_count": 926,
+            "exact_identical_channels_pct_of_rgb": 100.0,
+            "non_identical_channels_count": 0,
+            "non_identical_channels_pct_of_rgb": 0.0,
+            "max_channel_diff_overall": 0,
+            "max_channel_diff_buckets": {
+              "diff_0_exact_pseudo_grayscale": 926,
+              "diff_1_to_2": 0,
+              "diff_3_to_5": 0,
+              "diff_6_to_15": 0,
+              "diff_gt_15": 0
+            },
+            "top_non_identical_examples": []
+          }
+        },
+        "pituitary": {
+          "image_count": 1757,
+          "modes": {
+            "L": {
+              "count": 930,
+              "pct": 52.9311
+            },
+            "RGB": {
+              "count": 827,
+              "pct": 47.0689
+            }
+          },
+          "formats": {
+            "JPEG": {
+              "count": 1757,
+              "pct": 100.0
+            }
+          },
+          "rgb_pseudo_grayscale_check": {
+            "rgb_total": 827,
+            "exact_identical_channels_count": 827,
+            "exact_identical_channels_pct_of_rgb": 100.0,
+            "non_identical_channels_count": 0,
+            "non_identical_channels_pct_of_rgb": 0.0,
+            "max_channel_diff_overall": 0,
+            "max_channel_diff_buckets": {
+              "diff_0_exact_pseudo_grayscale": 827,
+              "diff_1_to_2": 0,
+              "diff_3_to_5": 0,
+              "diff_6_to_15": 0,
+              "diff_gt_15": 0
+            },
+            "top_non_identical_examples": []
+          }
+        }
+      }
+    }
+  },
+  "5_pixel_intensity_statistics": {
+    "method_note": "Exact 256-bin uint8 histogram over all pixels per class. L images use single channel; RGB images with exact identical channels use R (=G=B); any RGB images with channel differences use PIL convert('L') luminance.",
+    "classification_task": {
+      "glioma": {
+        "pooled_all_splits": {
+          "pixel_count": 367263744,
+          "min": 0,
+          "max": 255,
+          "mean": 33.3487,
+          "std": 40.1443,
+          "mean_norm_0_1": 0.130779,
+          "std_norm_0_1": 0.157429,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 2,
+            "p50": 7,
+            "p75": 61,
+            "p90": 86,
+            "p95": 110,
+            "p99": 162
+          },
+          "pct_zero_eq_0": 20.2881,
+          "pct_near_zero_le_5": 48.1675,
+          "pct_saturated_eq_255": 0.0004,
+          "nonzero_pixels": {
+            "pixel_count": 292752783,
+            "mean": 41.8366,
+            "std": 40.8244,
+            "p25": 3,
+            "p50": 40,
+            "p75": 67,
+            "p95": 118,
+            "p99": 167
+          }
+        },
+        "pooled_train": {
+          "pixel_count": 300679168,
+          "min": 0,
+          "max": 255,
+          "mean": 33.1041,
+          "std": 40.0639,
+          "mean_norm_0_1": 0.12982,
+          "std_norm_0_1": 0.157113,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 2,
+            "p50": 7,
+            "p75": 61,
+            "p90": 85,
+            "p95": 109,
+            "p99": 161
+          },
+          "pct_zero_eq_0": 20.6639,
+          "pct_near_zero_le_5": 48.5415,
+          "pct_saturated_eq_255": 0.0004,
+          "nonzero_pixels": {
+            "pixel_count": 238547182,
+            "mean": 41.7264,
+            "std": 40.7848,
+            "p25": 3,
+            "p50": 39,
+            "p75": 67,
+            "p95": 118,
+            "p99": 167
+          }
+        },
+        "pooled_test": {
+          "pixel_count": 66584576,
+          "min": 0,
+          "max": 255,
+          "mean": 34.4535,
+          "std": 40.4872,
+          "mean_norm_0_1": 0.135112,
+          "std_norm_0_1": 0.158773,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 2,
+            "p50": 9,
+            "p75": 62,
+            "p90": 87,
+            "p95": 110,
+            "p99": 163
+          },
+          "pct_zero_eq_0": 18.5914,
+          "pct_near_zero_le_5": 46.4783,
+          "pct_saturated_eq_255": 0.0005,
+          "nonzero_pixels": {
+            "pixel_count": 54205601,
+            "mean": 42.3217,
+            "std": 40.9947,
+            "p25": 4,
+            "p50": 40,
+            "p75": 68,
+            "p95": 118,
+            "p99": 169
+          }
+        },
+        "per_image_mean_distribution": {
+          "count": 1401,
+          "min": 13.6925048828125,
+          "p5": 21.332462310791016,
+          "p25": 26.47686004638672,
+          "median": 32.30634307861328,
+          "mean": 33.3487,
+          "std": 8.6574,
+          "p75": 39.06735610961914,
+          "p95": 48.57054138183594,
+          "max": 68.36316680908203
+        },
+        "per_image_std_distribution": {
+          "count": 1401,
+          "min": 20.82700465268827,
+          "p5": 29.17748484209374,
+          "p25": 34.91894618476926,
+          "median": 38.87276001102331,
+          "mean": 38.7813,
+          "std": 5.7119,
+          "p75": 42.57925519227798,
+          "p95": 48.151752176383376,
+          "max": 59.10512706443437
+        }
+      },
+      "meningioma": {
+        "pooled_all_splits": {
+          "pixel_count": 396776452,
+          "min": 0,
+          "max": 255,
+          "mean": 42.5658,
+          "std": 48.8383,
+          "mean_norm_0_1": 0.166925,
+          "std_norm_0_1": 0.191523,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 3,
+            "p50": 15,
+            "p75": 75,
+            "p90": 107,
+            "p95": 137,
+            "p99": 196
+          },
+          "pct_zero_eq_0": 14.1175,
+          "pct_near_zero_le_5": 41.111,
+          "pct_saturated_eq_255": 0.068,
+          "nonzero_pixels": {
+            "pixel_count": 340761714,
+            "mean": 49.5628,
+            "std": 49.2998,
+            "p25": 4,
+            "p50": 43,
+            "p75": 80,
+            "p95": 143,
+            "p99": 201
+          }
+        },
+        "pooled_train": {
+          "pixel_count": 332598870,
+          "min": 0,
+          "max": 255,
+          "mean": 41.7185,
+          "std": 47.8933,
+          "mean_norm_0_1": 0.163602,
+          "std_norm_0_1": 0.187817,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 3,
+            "p50": 13,
+            "p75": 74,
+            "p90": 105,
+            "p95": 134,
+            "p99": 191
+          },
+          "pct_zero_eq_0": 14.0035,
+          "pct_near_zero_le_5": 41.4926,
+          "pct_saturated_eq_255": 0.049,
+          "nonzero_pixels": {
+            "pixel_count": 286023401,
+            "mean": 48.5119,
+            "std": 48.35,
+            "p25": 4,
+            "p50": 41,
+            "p75": 79,
+            "p95": 140,
+            "p99": 195
+          }
+        },
+        "pooled_test": {
+          "pixel_count": 64177582,
+          "min": 0,
+          "max": 255,
+          "mean": 46.9566,
+          "std": 53.2533,
+          "mean_norm_0_1": 0.184143,
+          "std_norm_0_1": 0.208837,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 3,
+            "p50": 26,
+            "p75": 79,
+            "p90": 119,
+            "p95": 151,
+            "p99": 218
+          },
+          "pct_zero_eq_0": 14.708,
+          "pct_near_zero_le_5": 39.1335,
+          "pct_saturated_eq_255": 0.1666,
+          "nonzero_pixels": {
+            "pixel_count": 54738313,
+            "mean": 55.054,
+            "std": 53.6578,
+            "p25": 5,
+            "p50": 50,
+            "p75": 85,
+            "p95": 158,
+            "p99": 224
+          }
+        },
+        "per_image_mean_distribution": {
+          "count": 1635,
+          "min": 18.22806167602539,
+          "p5": 28.309448623657225,
+          "p25": 35.06611442565918,
+          "median": 41.14029312133789,
+          "mean": 44.9083,
+          "std": 16.0623,
+          "p75": 48.43992042541504,
+          "p95": 83.5370334128029,
+          "max": 137.76430335097
+        },
+        "per_image_std_distribution": {
+          "count": 1635,
+          "min": 25.302202363605524,
+          "p5": 37.92650485183513,
+          "p25": 42.060692204795124,
+          "median": 45.76031026022893,
+          "mean": 47.528,
+          "std": 8.8594,
+          "p75": 50.1774830754147,
+          "p95": 66.66379029973135,
+          "max": 90.85294949837257
+        }
+      },
+      "pituitary": {
+        "pooled_all_splits": {
+          "pixel_count": 458760751,
+          "min": 0,
+          "max": 255,
+          "mean": 49.109,
+          "std": 42.6796,
+          "mean_norm_0_1": 0.192584,
+          "std_norm_0_1": 0.167371,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 2,
+            "p25": 7,
+            "p50": 50,
+            "p75": 76,
+            "p90": 100,
+            "p95": 126,
+            "p99": 178
+          },
+          "pct_zero_eq_0": 8.1704,
+          "pct_near_zero_le_5": 18.878,
+          "pct_saturated_eq_255": 0.0048,
+          "nonzero_pixels": {
+            "pixel_count": 421278335,
+            "mean": 53.4783,
+            "std": 41.8325,
+            "p25": 10,
+            "p50": 56,
+            "p75": 78,
+            "p95": 129,
+            "p99": 180
+          }
+        },
+        "pooled_train": {
+          "pixel_count": 380903983,
+          "min": 0,
+          "max": 255,
+          "mean": 49.4434,
+          "std": 42.7182,
+          "mean_norm_0_1": 0.193896,
+          "std_norm_0_1": 0.167522,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 2,
+            "p25": 7,
+            "p50": 50,
+            "p75": 76,
+            "p90": 100,
+            "p95": 127,
+            "p99": 179
+          },
+          "pct_zero_eq_0": 7.8794,
+          "pct_near_zero_le_5": 18.3867,
+          "pct_saturated_eq_255": 0.0057,
+          "nonzero_pixels": {
+            "pixel_count": 350891174,
+            "mean": 53.6724,
+            "std": 41.8802,
+            "p25": 10,
+            "p50": 56,
+            "p75": 78,
+            "p95": 130,
+            "p99": 181
+          }
+        },
+        "pooled_test": {
+          "pixel_count": 77856768,
+          "min": 0,
+          "max": 255,
+          "mean": 47.4728,
+          "std": 42.4524,
+          "mean_norm_0_1": 0.186168,
+          "std_norm_0_1": 0.16648,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 1,
+            "p25": 6,
+            "p50": 48,
+            "p75": 75,
+            "p90": 99,
+            "p95": 125,
+            "p99": 174
+          },
+          "pct_zero_eq_0": 9.594,
+          "pct_near_zero_le_5": 21.2816,
+          "pct_saturated_eq_255": 0.0005,
+          "nonzero_pixels": {
+            "pixel_count": 70387161,
+            "mean": 52.5107,
+            "std": 41.5803,
+            "p25": 9,
+            "p50": 55,
+            "p75": 77,
+            "p95": 128,
+            "p99": 177
+          }
+        },
+        "per_image_mean_distribution": {
+          "count": 1757,
+          "min": 24.695899963378906,
+          "p5": 35.35642318725586,
+          "p25": 43.624366760253906,
+          "median": 49.463993072509766,
+          "mean": 48.9694,
+          "std": 8.2123,
+          "p75": 53.954978942871094,
+          "p95": 61.93854064941405,
+          "max": 102.33371600316656
+        },
+        "per_image_std_distribution": {
+          "count": 1757,
+          "min": 22.98302179045725,
+          "p5": 33.69908970392955,
+          "p25": 38.21781616582135,
+          "median": 41.37670594198348,
+          "mean": 41.3995,
+          "std": 4.7935,
+          "p75": 44.62984608364851,
+          "p95": 49.20158213556758,
+          "max": 75.2496768713592
+        }
+      },
+      "no_tumor": {
+        "pooled_all_splits": {
+          "pixel_count": 187728055,
+          "min": 0,
+          "max": 255,
+          "mean": 51.6758,
+          "std": 56.7658,
+          "mean_norm_0_1": 0.20265,
+          "std_norm_0_1": 0.222611,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 1,
+            "p50": 30,
+            "p75": 93,
+            "p90": 127,
+            "p95": 155,
+            "p99": 234
+          },
+          "pct_zero_eq_0": 23.4605,
+          "pct_near_zero_le_5": 36.817,
+          "pct_saturated_eq_255": 0.1125,
+          "nonzero_pixels": {
+            "pixel_count": 143686076,
+            "mean": 67.5152,
+            "std": 56.0415,
+            "p25": 12,
+            "p50": 67,
+            "p75": 104,
+            "p95": 166,
+            "p99": 245
+          }
+        },
+        "pooled_train": {
+          "pixel_count": 170115095,
+          "min": 0,
+          "max": 255,
+          "mean": 51.9435,
+          "std": 56.8643,
+          "mean_norm_0_1": 0.2037,
+          "std_norm_0_1": 0.222997,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 1,
+            "p50": 31,
+            "p75": 93,
+            "p90": 127,
+            "p95": 156,
+            "p99": 236
+          },
+          "pct_zero_eq_0": 22.9615,
+          "pct_near_zero_le_5": 36.3632,
+          "pct_saturated_eq_255": 0.1167,
+          "nonzero_pixels": {
+            "pixel_count": 131054184,
+            "mean": 67.4254,
+            "std": 56.1556,
+            "p25": 12,
+            "p50": 67,
+            "p75": 104,
+            "p95": 166,
+            "p99": 246
+          }
+        },
+        "pooled_test": {
+          "pixel_count": 17612960,
+          "min": 0,
+          "max": 255,
+          "mean": 49.0902,
+          "std": 55.7386,
+          "mean_norm_0_1": 0.19251,
+          "std_norm_0_1": 0.218583,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 0,
+            "p50": 22,
+            "p75": 91,
+            "p90": 128,
+            "p95": 151,
+            "p99": 201
+          },
+          "pct_zero_eq_0": 28.2807,
+          "pct_near_zero_le_5": 41.1999,
+          "pct_saturated_eq_255": 0.0722,
+          "nonzero_pixels": {
+            "pixel_count": 12631892,
+            "mean": 68.4476,
+            "std": 54.8352,
+            "p25": 11,
+            "p50": 69,
+            "p75": 107,
+            "p95": 161,
+            "p99": 222
+          }
+        },
+        "per_image_mean_distribution": {
+          "count": 1207,
+          "min": 17.26953477868112,
+          "p5": 28.934784900305754,
+          "p25": 40.87618028167635,
+          "median": 49.786673190805985,
+          "mean": 50.2481,
+          "std": 13.9158,
+          "p75": 58.04677306032319,
+          "p95": 75.12368931341568,
+          "max": 112.58222579956055
+        },
+        "per_image_std_distribution": {
+          "count": 1207,
+          "min": 27.788381865644464,
+          "p5": 38.141425930804445,
+          "p25": 46.278728406449396,
+          "median": 50.155714828708106,
+          "mean": 52.1721,
+          "std": 10.2644,
+          "p75": 55.6857728404883,
+          "p95": 75.75928374498874,
+          "max": 91.44980931841789
+        }
+      }
+    },
+    "segmentation_task_images": {
+      "glioma": {
+        "pooled_all_splits": {
+          "pixel_count": 367263744,
+          "min": 0,
+          "max": 255,
+          "mean": 33.3487,
+          "std": 40.1443,
+          "mean_norm_0_1": 0.130779,
+          "std_norm_0_1": 0.157429,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 2,
+            "p50": 7,
+            "p75": 61,
+            "p90": 86,
+            "p95": 110,
+            "p99": 162
+          },
+          "pct_zero_eq_0": 20.2881,
+          "pct_near_zero_le_5": 48.1675,
+          "pct_saturated_eq_255": 0.0004,
+          "nonzero_pixels": {
+            "pixel_count": 292752783,
+            "mean": 41.8366,
+            "std": 40.8244,
+            "p25": 3,
+            "p50": 40,
+            "p75": 67,
+            "p95": 118,
+            "p99": 167
+          }
+        },
+        "pooled_train": {
+          "pixel_count": 300679168,
+          "min": 0,
+          "max": 255,
+          "mean": 33.1041,
+          "std": 40.0639,
+          "mean_norm_0_1": 0.12982,
+          "std_norm_0_1": 0.157113,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 2,
+            "p50": 7,
+            "p75": 61,
+            "p90": 85,
+            "p95": 109,
+            "p99": 161
+          },
+          "pct_zero_eq_0": 20.6639,
+          "pct_near_zero_le_5": 48.5415,
+          "pct_saturated_eq_255": 0.0004,
+          "nonzero_pixels": {
+            "pixel_count": 238547182,
+            "mean": 41.7264,
+            "std": 40.7848,
+            "p25": 3,
+            "p50": 39,
+            "p75": 67,
+            "p95": 118,
+            "p99": 167
+          }
+        },
+        "pooled_test": {
+          "pixel_count": 66584576,
+          "min": 0,
+          "max": 255,
+          "mean": 34.4535,
+          "std": 40.4872,
+          "mean_norm_0_1": 0.135112,
+          "std_norm_0_1": 0.158773,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 2,
+            "p50": 9,
+            "p75": 62,
+            "p90": 87,
+            "p95": 110,
+            "p99": 163
+          },
+          "pct_zero_eq_0": 18.5914,
+          "pct_near_zero_le_5": 46.4783,
+          "pct_saturated_eq_255": 0.0005,
+          "nonzero_pixels": {
+            "pixel_count": 54205601,
+            "mean": 42.3217,
+            "std": 40.9947,
+            "p25": 4,
+            "p50": 40,
+            "p75": 68,
+            "p95": 118,
+            "p99": 169
+          }
+        },
+        "per_image_mean_distribution": {
+          "count": 1401,
+          "min": 13.6925048828125,
+          "p5": 21.332462310791016,
+          "p25": 26.47686004638672,
+          "median": 32.30634307861328,
+          "mean": 33.3487,
+          "std": 8.6574,
+          "p75": 39.06735610961914,
+          "p95": 48.57054138183594,
+          "max": 68.36316680908203
+        },
+        "per_image_std_distribution": {
+          "count": 1401,
+          "min": 20.82700465268827,
+          "p5": 29.17748484209374,
+          "p25": 34.91894618476926,
+          "median": 38.87276001102331,
+          "mean": 38.7813,
+          "std": 5.7119,
+          "p75": 42.57925519227798,
+          "p95": 48.151752176383376,
+          "max": 59.10512706443437
+        }
+      },
+      "meningioma": {
+        "pooled_all_splits": {
+          "pixel_count": 396776452,
+          "min": 0,
+          "max": 255,
+          "mean": 42.5658,
+          "std": 48.8383,
+          "mean_norm_0_1": 0.166925,
+          "std_norm_0_1": 0.191523,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 3,
+            "p50": 15,
+            "p75": 75,
+            "p90": 107,
+            "p95": 137,
+            "p99": 196
+          },
+          "pct_zero_eq_0": 14.1175,
+          "pct_near_zero_le_5": 41.111,
+          "pct_saturated_eq_255": 0.068,
+          "nonzero_pixels": {
+            "pixel_count": 340761714,
+            "mean": 49.5628,
+            "std": 49.2998,
+            "p25": 4,
+            "p50": 43,
+            "p75": 80,
+            "p95": 143,
+            "p99": 201
+          }
+        },
+        "pooled_train": {
+          "pixel_count": 332598870,
+          "min": 0,
+          "max": 255,
+          "mean": 41.7185,
+          "std": 47.8933,
+          "mean_norm_0_1": 0.163602,
+          "std_norm_0_1": 0.187817,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 3,
+            "p50": 13,
+            "p75": 74,
+            "p90": 105,
+            "p95": 134,
+            "p99": 191
+          },
+          "pct_zero_eq_0": 14.0035,
+          "pct_near_zero_le_5": 41.4926,
+          "pct_saturated_eq_255": 0.049,
+          "nonzero_pixels": {
+            "pixel_count": 286023401,
+            "mean": 48.5119,
+            "std": 48.35,
+            "p25": 4,
+            "p50": 41,
+            "p75": 79,
+            "p95": 140,
+            "p99": 195
+          }
+        },
+        "pooled_test": {
+          "pixel_count": 64177582,
+          "min": 0,
+          "max": 255,
+          "mean": 46.9566,
+          "std": 53.2533,
+          "mean_norm_0_1": 0.184143,
+          "std_norm_0_1": 0.208837,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 0,
+            "p25": 3,
+            "p50": 26,
+            "p75": 79,
+            "p90": 119,
+            "p95": 151,
+            "p99": 218
+          },
+          "pct_zero_eq_0": 14.708,
+          "pct_near_zero_le_5": 39.1335,
+          "pct_saturated_eq_255": 0.1666,
+          "nonzero_pixels": {
+            "pixel_count": 54738313,
+            "mean": 55.054,
+            "std": 53.6578,
+            "p25": 5,
+            "p50": 50,
+            "p75": 85,
+            "p95": 158,
+            "p99": 224
+          }
+        },
+        "per_image_mean_distribution": {
+          "count": 1635,
+          "min": 18.22806167602539,
+          "p5": 28.309448623657225,
+          "p25": 35.06611442565918,
+          "median": 41.14029312133789,
+          "mean": 44.9083,
+          "std": 16.0623,
+          "p75": 48.43992042541504,
+          "p95": 83.5370334128029,
+          "max": 137.76430335097
+        },
+        "per_image_std_distribution": {
+          "count": 1635,
+          "min": 25.302202363605524,
+          "p5": 37.92650485183513,
+          "p25": 42.060692204795124,
+          "median": 45.76031026022893,
+          "mean": 47.528,
+          "std": 8.8594,
+          "p75": 50.1774830754147,
+          "p95": 66.66379029973135,
+          "max": 90.85294949837257
+        }
+      },
+      "pituitary": {
+        "pooled_all_splits": {
+          "pixel_count": 458760751,
+          "min": 0,
+          "max": 255,
+          "mean": 49.109,
+          "std": 42.6796,
+          "mean_norm_0_1": 0.192584,
+          "std_norm_0_1": 0.167371,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 2,
+            "p25": 7,
+            "p50": 50,
+            "p75": 76,
+            "p90": 100,
+            "p95": 126,
+            "p99": 178
+          },
+          "pct_zero_eq_0": 8.1704,
+          "pct_near_zero_le_5": 18.878,
+          "pct_saturated_eq_255": 0.0048,
+          "nonzero_pixels": {
+            "pixel_count": 421278335,
+            "mean": 53.4783,
+            "std": 41.8325,
+            "p25": 10,
+            "p50": 56,
+            "p75": 78,
+            "p95": 129,
+            "p99": 180
+          }
+        },
+        "pooled_train": {
+          "pixel_count": 380903983,
+          "min": 0,
+          "max": 255,
+          "mean": 49.4434,
+          "std": 42.7182,
+          "mean_norm_0_1": 0.193896,
+          "std_norm_0_1": 0.167522,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 2,
+            "p25": 7,
+            "p50": 50,
+            "p75": 76,
+            "p90": 100,
+            "p95": 127,
+            "p99": 179
+          },
+          "pct_zero_eq_0": 7.8794,
+          "pct_near_zero_le_5": 18.3867,
+          "pct_saturated_eq_255": 0.0057,
+          "nonzero_pixels": {
+            "pixel_count": 350891174,
+            "mean": 53.6724,
+            "std": 41.8802,
+            "p25": 10,
+            "p50": 56,
+            "p75": 78,
+            "p95": 130,
+            "p99": 181
+          }
+        },
+        "pooled_test": {
+          "pixel_count": 77856768,
+          "min": 0,
+          "max": 255,
+          "mean": 47.4728,
+          "std": 42.4524,
+          "mean_norm_0_1": 0.186168,
+          "std_norm_0_1": 0.16648,
+          "percentiles": {
+            "p1": 0,
+            "p5": 0,
+            "p10": 1,
+            "p25": 6,
+            "p50": 48,
+            "p75": 75,
+            "p90": 99,
+            "p95": 125,
+            "p99": 174
+          },
+          "pct_zero_eq_0": 9.594,
+          "pct_near_zero_le_5": 21.2816,
+          "pct_saturated_eq_255": 0.0005,
+          "nonzero_pixels": {
+            "pixel_count": 70387161,
+            "mean": 52.5107,
+            "std": 41.5803,
+            "p25": 9,
+            "p50": 55,
+            "p75": 77,
+            "p95": 128,
+            "p99": 177
+          }
+        },
+        "per_image_mean_distribution": {
+          "count": 1757,
+          "min": 24.695899963378906,
+          "p5": 35.35642318725586,
+          "p25": 43.624366760253906,
+          "median": 49.463993072509766,
+          "mean": 48.9694,
+          "std": 8.2123,
+          "p75": 53.954978942871094,
+          "p95": 61.93854064941405,
+          "max": 102.33371600316656
+        },
+        "per_image_std_distribution": {
+          "count": 1757,
+          "min": 22.98302179045725,
+          "p5": 33.69908970392955,
+          "p25": 38.21781616582135,
+          "median": 41.37670594198348,
+          "mean": 41.3995,
+          "std": 4.7935,
+          "p75": 44.62984608364851,
+          "p95": 49.20158213556758,
+          "max": 75.2496768713592
+        }
+      }
+    }
+  },
+  "6_sample_grid_images": {
+    "selection_rule": "Deterministic: for each of the 4 classes, selected the median-indexed training image from each anatomical plane (axial, coronal, sagittal).",
+    "samples": {
+      "glioma": [
+        {
+          "zip_path": "brisc2025/classification_task/train/glioma/brisc2025_train_00198_gl_ax_t1.jpg",
+          "basename": "brisc2025_train_00198_gl_ax_t1.jpg",
+          "split": "train",
+          "class": "glioma",
+          "plane": "axial",
+          "width": 512,
+          "height": 512,
+          "mode": "L",
+          "exif_orientation": null,
+          "img_mean": 26.04,
+          "img_std": 33.65
+        },
+        {
+          "zip_path": "brisc2025/classification_task/train/glioma/brisc2025_train_00610_gl_co_t1.jpg",
+          "basename": "brisc2025_train_00610_gl_co_t1.jpg",
+          "split": "train",
+          "class": "glioma",
+          "plane": "coronal",
+          "width": 512,
+          "height": 512,
+          "mode": "L",
+          "exif_orientation": null,
+          "img_mean": 29.2,
+          "img_std": 36.77
+        },
+        {
+          "zip_path": "brisc2025/classification_task/train/glioma/brisc2025_train_00986_gl_sa_t1.jpg",
+          "basename": "brisc2025_train_00986_gl_sa_t1.jpg",
+          "split": "train",
+          "class": "glioma",
+          "plane": "sagittal",
+          "width": 512,
+          "height": 512,
+          "mode": "L",
+          "exif_orientation": null,
+          "img_mean": 29.92,
+          "img_std": 42.67
+        }
+      ],
+      "meningioma": [
+        {
+          "zip_path": "brisc2025/classification_task/train/meningioma/brisc2025_train_01359_me_ax_t1.jpg",
+          "basename": "brisc2025_train_01359_me_ax_t1.jpg",
+          "split": "train",
+          "class": "meningioma",
+          "plane": "axial",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "exif_orientation": null,
+          "img_mean": 37.31,
+          "img_std": 47.25
+        },
+        {
+          "zip_path": "brisc2025/classification_task/train/meningioma/brisc2025_train_01784_me_co_t1.jpg",
+          "basename": "brisc2025_train_01784_me_co_t1.jpg",
+          "split": "train",
+          "class": "meningioma",
+          "plane": "coronal",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "exif_orientation": null,
+          "img_mean": 53.1,
+          "img_std": 49.56
+        },
+        {
+          "zip_path": "brisc2025/classification_task/train/meningioma/brisc2025_train_02237_me_sa_t1.jpg",
+          "basename": "brisc2025_train_02237_me_sa_t1.jpg",
+          "split": "train",
+          "class": "meningioma",
+          "plane": "sagittal",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "exif_orientation": null,
+          "img_mean": 51.84,
+          "img_std": 43.18
+        }
+      ],
+      "pituitary": [
+        {
+          "zip_path": "brisc2025/classification_task/train/pituitary/brisc2025_train_03757_pi_ax_t1.jpg",
+          "basename": "brisc2025_train_03757_pi_ax_t1.jpg",
+          "split": "train",
+          "class": "pituitary",
+          "plane": "axial",
+          "width": 512,
+          "height": 512,
+          "mode": "L",
+          "exif_orientation": null,
+          "img_mean": 50.08,
+          "img_std": 49.29
+        },
+        {
+          "zip_path": "brisc2025/classification_task/train/pituitary/brisc2025_train_04225_pi_co_t1.jpg",
+          "basename": "brisc2025_train_04225_pi_co_t1.jpg",
+          "split": "train",
+          "class": "pituitary",
+          "plane": "coronal",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "exif_orientation": null,
+          "img_mean": 44.03,
+          "img_std": 39.45
+        },
+        {
+          "zip_path": "brisc2025/classification_task/train/pituitary/brisc2025_train_04740_pi_sa_t1.jpg",
+          "basename": "brisc2025_train_04740_pi_sa_t1.jpg",
+          "split": "train",
+          "class": "pituitary",
+          "plane": "sagittal",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "exif_orientation": null,
+          "img_mean": 63.18,
+          "img_std": 44.41
+        }
+      ],
+      "no_tumor": [
+        {
+          "zip_path": "brisc2025/classification_task/train/no_tumor/brisc2025_train_02653_no_ax_t1.jpg",
+          "basename": "brisc2025_train_02653_no_ax_t1.jpg",
+          "split": "train",
+          "class": "no_tumor",
+          "plane": "axial",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "exif_orientation": null,
+          "img_mean": 60.65,
+          "img_std": 48.8
+        },
+        {
+          "zip_path": "brisc2025/classification_task/train/no_tumor/brisc2025_train_02984_no_co_t1.jpg",
+          "basename": "brisc2025_train_02984_no_co_t1.jpg",
+          "split": "train",
+          "class": "no_tumor",
+          "plane": "coronal",
+          "width": 216,
+          "height": 369,
+          "mode": "RGB",
+          "exif_orientation": 3,
+          "img_mean": 56.97,
+          "img_std": 55.1
+        },
+        {
+          "zip_path": "brisc2025/classification_task/train/no_tumor/brisc2025_train_03341_no_sa_t1.jpg",
+          "basename": "brisc2025_train_03341_no_sa_t1.jpg",
+          "split": "train",
+          "class": "no_tumor",
+          "plane": "sagittal",
+          "width": 369,
+          "height": 369,
+          "mode": "RGB",
+          "exif_orientation": 8,
+          "img_mean": 46.37,
+          "img_std": 49.51
+        }
+      ]
+    }
+  }
+}

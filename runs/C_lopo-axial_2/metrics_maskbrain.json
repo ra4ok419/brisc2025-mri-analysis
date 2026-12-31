@@ -1,0 +1,121 @@
+{
+  "test": {
+    "macro_f1": 0.047058823529411764,
+    "recall_glioma": 0.0,
+    "recall_meningioma": 0.0,
+    "recall_pituitary": 0.0,
+    "recall_no_tumor": 0.9411764705882353,
+    "auroc_ovr_macro": 0.47866828405361017,
+    "auroc_tumor_vs_no_tumor": 0.5180265654648957,
+    "tumor_sens_at_thr": 1.0,
+    "tumor_spec_at_thr": 0.0,
+    "dice": 0.0,
+    "iou": 0.0,
+    "hd95": 717.1768765175253,
+    "dice_glioma": 0.0,
+    "iou_glioma": 0.0,
+    "hd95_glioma": 724.0773439350248,
+    "dice_meningioma": 0.0,
+    "iou_meningioma": 0.0,
+    "hd95_meningioma": 711.0288185226907,
+    "dice_pituitary": 0.0,
+    "iou_pituitary": 0.0,
+    "hd95_pituitary": 715.997535903924,
+    "no_tumor_nonempty_mask_share": 0.058823529411764705
+  },
+  "test_ci95": {
+    "macro_f1": [
+      0.03312266924842226,
+      0.06373937677053824
+    ],
+    "recall_glioma": [
+      0.0,
+      0.0
+    ],
+    "recall_meningioma": [
+      0.0,
+      0.0
+    ],
+    "recall_pituitary": [
+      0.0,
+      0.0
+    ],
+    "recall_no_tumor": [
+      0.8436239919354839,
+      1.0
+    ],
+    "auroc_ovr_macro": [
+      0.4507211262086245,
+      0.5077354170757626
+    ],
+    "auroc_tumor_vs_no_tumor": [
+      0.44591681322150073,
+      0.5831815786795524
+    ],
+    "tumor_sens_at_thr": [
+      1.0,
+      1.0
+    ],
+    "tumor_spec_at_thr": [
+      0.0,
+      0.0
+    ],
+    "dice": [
+      0.0,
+      0.0
+    ],
+    "iou": [
+      0.0,
+      0.0
+    ],
+    "hd95": [
+      707.8570631245674,
+      722.4149503638811
+    ],
+    "dice_glioma": [
+      0.0,
+      0.0
+    ],
+    "iou_glioma": [
+      0.0,
+      0.0
+    ],
+    "hd95_glioma": [
+      724.0773439350247,
+      724.0773439350252
+    ],
+    "dice_meningioma": [
+      0.0,
+      0.0
+    ],
+    "iou_meningioma": [
+      0.0,
+      0.0
+    ],
+    "hd95_meningioma": [
+      687.6786699573423,
+      724.0773439350248
+    ],
+    "dice_pituitary": [
+      0.0,
+      0.0
+    ],
+    "iou_pituitary": [
+      0.0,
+      0.0
+    ],
+    "hd95_pituitary": [
+      701.0657706837036,
+      724.0773439350253
+    ],
+    "no_tumor_nonempty_mask_share": [
+      0.0,
+      0.15637600806451615
+    ]
+  },
+  "n_test": 313,
+  "pred_class_counts": {
+    "0": 7,
+    "3": 306
+  }
+}

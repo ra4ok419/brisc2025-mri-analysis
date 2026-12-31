@@ -1,0 +1,78 @@
+{
+  "tumor_vs_no_tumor_threshold": 0.002784395217895492,
+  "n_val": 678,
+  "n_test": 313,
+  "val": {
+    "macro_f1": 0.9913690411699669,
+    "recall_glioma": 0.9933774834437086,
+    "recall_meningioma": 0.988950276243094,
+    "recall_pituitary": 0.9902912621359223,
+    "recall_no_tumor": 0.9928571428571429,
+    "auroc_ovr_macro": 0.9995102045067907,
+    "auroc_tumor_vs_no_tumor": 0.9999336165693042,
+    "tumor_sens_at_thr": 1.0,
+    "tumor_spec_at_thr": 0.95
+  },
+  "test": {
+    "macro_f1": 0.5673188297283274,
+    "recall_glioma": 0.8,
+    "recall_meningioma": 0.8611111111111112,
+    "recall_pituitary": 0.040983606557377046,
+    "recall_no_tumor": 1.0,
+    "auroc_ovr_macro": 0.8687441810472898,
+    "auroc_tumor_vs_no_tumor": 0.997786211258697,
+    "tumor_sens_at_thr": 0.996415770609319,
+    "tumor_spec_at_thr": 0.6764705882352942
+  },
+  "test_ci95": {
+    "macro_f1": [
+      0.526457463644901,
+      0.6079010033867427
+    ],
+    "recall_glioma": [
+      0.7134236453201971,
+      0.8873809523809523
+    ],
+    "recall_meningioma": [
+      0.7676573426573426,
+      0.9402985074626866
+    ],
+    "recall_pituitary": [
+      0.008064516129032258,
+      0.08001935840707963
+    ],
+    "recall_no_tumor": [
+      1.0,
+      1.0
+    ],
+    "auroc_ovr_macro": [
+      0.8419751703948916,
+      0.8941008789923467
+    ],
+    "auroc_tumor_vs_no_tumor": [
+      0.9934094597433109,
+      1.0
+    ],
+    "tumor_sens_at_thr": [
+      0.9888233458177278,
+      1.0
+    ],
+    "tumor_spec_at_thr": [
+      0.5302849264705882,
+      0.8333333333333334
+    ]
+  },
+  "test_by_plane": {
+    "axial": {
+      "macro_f1": 0.5673188297283274,
+      "recall_glioma": 0.8,
+      "recall_meningioma": 0.8611111111111112,
+      "recall_pituitary": 0.040983606557377046,
+      "recall_no_tumor": 1.0,
+      "auroc_ovr_macro": 0.8687441810472898,
+      "auroc_tumor_vs_no_tumor": 0.997786211258697,
+      "tumor_sens_at_thr": 0.996415770609319,
+      "tumor_spec_at_thr": 0.6764705882352942
+    }
+  }
+}

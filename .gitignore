@@ -1,0 +1,13 @@
+archive.zip
+data_clean/
+data_preproc/
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+runs/**/*.pt
+runs/_cache/
+runs/_bench/
+runs/_review/
+runs/*.pid
+.env

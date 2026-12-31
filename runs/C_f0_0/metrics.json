@@ -1,0 +1,219 @@
+{
+  "tumor_vs_no_tumor_threshold": 0.0007111728191375709,
+  "n_val": 954,
+  "n_test": 872,
+  "val": {
+    "macro_f1": 0.9889347982052326,
+    "recall_glioma": 0.9869565217391304,
+    "recall_meningioma": 0.981203007518797,
+    "recall_pituitary": 0.9965635738831615,
+    "recall_no_tumor": 0.9940119760479041,
+    "auroc_ovr_macro": 0.9998165845804254,
+    "auroc_tumor_vs_no_tumor": 0.9999543479749522,
+    "tumor_sens_at_thr": 1.0,
+    "tumor_spec_at_thr": 0.9461077844311377,
+    "dice": 0.8604904518856393,
+    "iou": 0.7874992069460687,
+    "hd95": 21.72130115087257,
+    "dice_glioma": 0.7535786794766262,
+    "iou_glioma": 0.6574933780029117,
+    "hd95_glioma": 42.100651529059746,
+    "dice_meningioma": 0.9313521698362769,
+    "iou_meningioma": 0.8826248635862795,
+    "hd95_meningioma": 15.836260273509593,
+    "dice_pituitary": 0.8802172239791224,
+    "iou_pituitary": 0.803299605539299,
+    "hd95_pituitary": 10.993363990719654,
+    "no_tumor_nonempty_mask_share": 0.9341317365269461,
+    "no_tumor_nonempty_mask_share_gated": 0.0
+  },
+  "test": {
+    "macro_f1": 0.9833938122608948,
+    "recall_glioma": 0.9604743083003953,
+    "recall_meningioma": 0.9852941176470589,
+    "recall_pituitary": 0.9932203389830508,
+    "recall_no_tumor": 1.0,
+    "auroc_ovr_macro": 0.9994945485777902,
+    "auroc_tumor_vs_no_tumor": 0.9999999999999999,
+    "tumor_sens_at_thr": 1.0,
+    "tumor_spec_at_thr": 0.9666666666666667,
+    "dice": 0.8508573545027136,
+    "iou": 0.7770460780049969,
+    "hd95": 22.342598144284555,
+    "dice_glioma": 0.7426195802597256,
+    "iou_glioma": 0.6525242279774572,
+    "hd95_glioma": 49.67832855276303,
+    "dice_meningioma": 0.9353881648448356,
+    "iou_meningioma": 0.8850193585076936,
+    "hd95_meningioma": 8.655731663952437,
+    "dice_pituitary": 0.8852298005151992,
+    "iou_pituitary": 0.8091731249013275,
+    "hd95_pituitary": 8.363550580361496,
+    "no_tumor_nonempty_mask_share": 0.9083333333333333,
+    "no_tumor_nonempty_mask_share_gated": 0.0
+  },
+  "test_ci95": {
+    "macro_f1": [
+      0.9747623031977407,
+      0.9913005890252581
+    ],
+    "recall_glioma": [
+      0.9330708661417323,
+      0.9805511393746688
+    ],
+    "recall_meningioma": [
+      0.9691475019825535,
+      1.0
+    ],
+    "recall_pituitary": [
+      0.9832449494949494,
+      1.0
+    ],
+    "recall_no_tumor": [
+      1.0,
+      1.0
+    ],
+    "auroc_ovr_macro": [
+      0.9989738708520725,
+      0.9998699816283932
+    ],
+    "auroc_tumor_vs_no_tumor": [
+      0.9999999999999999,
+      1.0
+    ],
+    "tumor_sens_at_thr": [
+      1.0,
+      1.0
+    ],
+    "tumor_spec_at_thr": [
+      0.9285714285714286,
+      0.9920963004624422
+    ],
+    "dice": [
+      0.8369196194122243,
+      0.8647306370457155
+    ],
+    "iou": [
+      0.7622129540504019,
+      0.7929102582581341
+    ],
+    "hd95": [
+      17.800760132087873,
+      27.471574630478532
+    ],
+    "dice_glioma": [
+      0.7096973327736374,
+      0.7778965200215512
+    ],
+    "iou_glioma": [
+      0.6181999801474288,
+      0.6909811609176035
+    ],
+    "hd95_glioma": [
+      37.0669628203175,
+      64.91424637186194
+    ],
+    "dice_meningioma": [
+      0.9258536707812061,
+      0.9440811440744004
+    ],
+    "iou_meningioma": [
+      0.8709611430610912,
+      0.8983202678519209
+    ],
+    "hd95_meningioma": [
+      6.775811576656352,
+      11.355250694636446
+    ],
+    "dice_pituitary": [
+      0.871486424754605,
+      0.8983032399126888
+    ],
+    "iou_pituitary": [
+      0.7913400116773297,
+      0.8269514379174357
+    ],
+    "hd95_pituitary": [
+      7.390487331837792,
+      9.323826724560083
+    ],
+    "no_tumor_nonempty_mask_share": [
+      0.853969435736677,
+      0.9585141184573003
+    ]
+  },
+  "test_by_plane": {
+    "axial": {
+      "macro_f1": 0.973238360177063,
+      "recall_glioma": 0.9411764705882353,
+      "recall_meningioma": 0.9722222222222222,
+      "recall_pituitary": 0.9918032786885246,
+      "recall_no_tumor": 1.0,
+      "auroc_ovr_macro": 0.9992100687982282,
+      "auroc_tumor_vs_no_tumor": 1.0,
+      "tumor_sens_at_thr": 1.0,
+      "tumor_spec_at_thr": 0.8823529411764706,
+      "dice": 0.8266281217602888,
+      "iou": 0.7514146674860109,
+      "hd95": 29.768516780136025,
+      "dice_glioma": 0.6647209814722099,
+      "iou_glioma": 0.5777443445283305,
+      "hd95_glioma": 77.51983829791232,
+      "dice_meningioma": 0.9242813661348248,
+      "iou_meningioma": 0.8673721219062226,
+      "hd95_meningioma": 10.481316026268743,
+      "dice_pituitary": 0.88180085396947,
+      "iou_pituitary": 0.8039805751347616,
+      "hd95_pituitary": 7.881763708557817,
+      "no_tumor_nonempty_mask_share": 0.8235294117647058
+    },
+    "coronal": {
+      "macro_f1": 0.986656830005702,
+      "recall_glioma": 0.9625,
+      "recall_meningioma": 0.9846153846153847,
+      "recall_pituitary": 1.0,
+      "recall_no_tumor": 1.0,
+      "auroc_ovr_macro": 0.9998284660770135,
+      "auroc_tumor_vs_no_tumor": 1.0,
+      "tumor_sens_at_thr": 1.0,
+      "tumor_spec_at_thr": 1.0,
+      "dice": 0.8494360614424848,
+      "iou": 0.7725493469785729,
+      "hd95": 18.50891868209308,
+      "dice_glioma": 0.7576022674739367,
+      "iou_glioma": 0.6632275781050889,
+      "hd95_glioma": 35.56993772586161,
+      "dice_meningioma": 0.9318944591235703,
+      "iou_meningioma": 0.8808416368065478,
+      "hd95_meningioma": 7.572801536276127,
+      "dice_pituitary": 0.8722740806173503,
+      "iou_pituitary": 0.7921670788298413,
+      "hd95_pituitary": 10.991287543893305,
+      "no_tumor_nonempty_mask_share": 0.9565217391304348
+    },
+    "sagittal": {
+      "macro_f1": 0.9901899959227711,
+      "recall_glioma": 0.9772727272727273,
+      "recall_meningioma": 1.0,
+      "recall_pituitary": 0.9883720930232558,
+      "recall_no_tumor": 1.0,
+      "auroc_ovr_macro": 0.9997621539252911,
+      "auroc_tumor_vs_no_tumor": 1.0,
+      "tumor_sens_at_thr": 1.0,
+      "tumor_spec_at_thr": 1.0,
+      "dice": 0.8802751799181067,
+      "iou": 0.8110477590544891,
+      "hd95": 17.436300782566143,
+      "dice_glioma": 0.8042419202574752,
+      "iou_glioma": 0.7150244789202443,
+      "hd95_glioma": 35.61177102792693,
+      "dice_meningioma": 0.9507132451284623,
+      "iou_meningioma": 0.9080365666551622,
+      "hd95_meningioma": 7.744513517865668,
+      "dice_pituitary": 0.9032004878371969,
+      "iou_pituitary": 0.8337430909448195,
+      "hd95_pituitary": 6.388723633068259,
+      "no_tumor_nonempty_mask_share": 0.925
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "test": {
+    "macro_f1": 0.06230529595015576,
+    "recall_glioma": 0.0,
+    "recall_meningioma": 0.0,
+    "recall_pituitary": 0.0,
+    "recall_no_tumor": 1.0,
+    "auroc_ovr_macro": 0.5789365484508702,
+    "auroc_tumor_vs_no_tumor": 0.700363070539419,
+    "tumor_sens_at_thr": 0.004149377593360996,
+    "tumor_spec_at_thr": 1.0
+  },
+  "test_ci95": {
+    "macro_f1": [
+      0.046914286158824994,
+      0.07840818306322757
+    ],
+    "recall_glioma": [
+      0.0,
+      0.0
+    ],
+    "recall_meningioma": [
+      0.0,
+      0.0
+    ],
+    "recall_pituitary": [
+      0.0,
+      0.0
+    ],
+    "recall_no_tumor": [
+      1.0,
+      1.0
+    ],
+    "auroc_ovr_macro": [
+      0.5603328784982882,
+      0.6021984846509959
+    ],
+    "auroc_tumor_vs_no_tumor": [
+      0.6553470622119816,
+      0.7418049446887911
+    ],
+    "tumor_sens_at_thr": [
+      0.0,
+      0.01293243394536498
+    ],
+    "tumor_spec_at_thr": [
+      1.0,
+      1.0
+    ]
+  },
+  "n_test": 281,
+  "pred_class_counts": {
+    "3": 281
+  }
+}

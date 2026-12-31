@@ -1,0 +1,2790 @@
+{
+  "tree": {
+    "root_files": [
+      {
+        "file": "README.md",
+        "ext": "md"
+      },
+      {
+        "file": "manifest.csv",
+        "ext": "csv"
+      },
+      {
+        "file": "manifest.csv.sha256",
+        "ext": "sha256"
+      },
+      {
+        "file": "manifest.json",
+        "ext": "json"
+      },
+      {
+        "file": "manifest.json.sha256",
+        "ext": "sha256"
+      }
+    ],
+    "dirs": [
+      {
+        "dir": "classification_task",
+        "depth": 1,
+        "files_recursive": 6000,
+        "extensions": {
+          "jpg": 6000
+        }
+      },
+      {
+        "dir": "classification_task/test",
+        "depth": 2,
+        "files_recursive": 1000,
+        "extensions": {
+          "jpg": 1000
+        }
+      },
+      {
+        "dir": "classification_task/test/glioma",
+        "depth": 3,
+        "files_recursive": 254,
+        "extensions": {
+          "jpg": 254
+        }
+      },
+      {
+        "dir": "classification_task/test/meningioma",
+        "depth": 3,
+        "files_recursive": 306,
+        "extensions": {
+          "jpg": 306
+        }
+      },
+      {
+        "dir": "classification_task/test/no_tumor",
+        "depth": 3,
+        "files_recursive": 140,
+        "extensions": {
+          "jpg": 140
+        }
+      },
+      {
+        "dir": "classification_task/test/pituitary",
+        "depth": 3,
+        "files_recursive": 300,
+        "extensions": {
+          "jpg": 300
+        }
+      },
+      {
+        "dir": "classification_task/train",
+        "depth": 2,
+        "files_recursive": 5000,
+        "extensions": {
+          "jpg": 5000
+        }
+      },
+      {
+        "dir": "classification_task/train/glioma",
+        "depth": 3,
+        "files_recursive": 1147,
+        "extensions": {
+          "jpg": 1147
+        }
+      },
+      {
+        "dir": "classification_task/train/meningioma",
+        "depth": 3,
+        "files_recursive": 1329,
+        "extensions": {
+          "jpg": 1329
+        }
+      },
+      {
+        "dir": "classification_task/train/no_tumor",
+        "depth": 3,
+        "files_recursive": 1067,
+        "extensions": {
+          "jpg": 1067
+        }
+      },
+      {
+        "dir": "classification_task/train/pituitary",
+        "depth": 3,
+        "files_recursive": 1457,
+        "extensions": {
+          "jpg": 1457
+        }
+      },
+      {
+        "dir": "segmentation_task",
+        "depth": 1,
+        "files_recursive": 9586,
+        "extensions": {
+          "jpg": 4793,
+          "png": 4793
+        }
+      },
+      {
+        "dir": "segmentation_task/test",
+        "depth": 2,
+        "files_recursive": 1720,
+        "extensions": {
+          "jpg": 860,
+          "png": 860
+        }
+      },
+      {
+        "dir": "segmentation_task/test/images",
+        "depth": 3,
+        "files_recursive": 860,
+        "extensions": {
+          "jpg": 860
+        }
+      },
+      {
+        "dir": "segmentation_task/test/masks",
+        "depth": 3,
+        "files_recursive": 860,
+        "extensions": {
+          "png": 860
+        }
+      },
+      {
+        "dir": "segmentation_task/train",
+        "depth": 2,
+        "files_recursive": 7866,
+        "extensions": {
+          "jpg": 3933,
+          "png": 3933
+        }
+      },
+      {
+        "dir": "segmentation_task/train/images",
+        "depth": 3,
+        "files_recursive": 3933,
+        "extensions": {
+          "jpg": 3933
+        }
+      },
+      {
+        "dir": "segmentation_task/train/masks",
+        "depth": 3,
+        "files_recursive": 3933,
+        "extensions": {
+          "png": 3933
+        }
+      }
+    ]
+  },
+  "manifest": {
+    "manifest.csv": {
+      "sha256_matches_sidecar": true,
+      "fields": [
+        "relative_path",
+        "filename",
+        "task",
+        "split",
+        "index",
+        "tumor_code",
+        "tumor_label",
+        "plane_code",
+        "plane_label",
+        "sequence",
+        "is_mask",
+        "linked_image",
+        "width",
+        "height",
+        "file_size_bytes",
+        "sha256"
+      ],
+      "rows": 15586
+    },
+    "manifest.json": {
+      "sha256_matches_sidecar": true,
+      "type": "list",
+      "rows": 15586,
+      "fields": [
+        "relative_path",
+        "filename",
+        "task",
+        "split",
+        "index",
+        "tumor_code",
+        "tumor_label",
+        "plane_code",
+        "plane_label",
+        "sequence",
+        "is_mask",
+        "linked_image",
+        "width",
+        "height",
+        "file_size_bytes",
+        "sha256"
+      ]
+    },
+    "sample_rows": [
+      {
+        "relative_path": "classification_task\\test\\glioma\\brisc2025_test_00001_gl_ax_t1.jpg",
+        "filename": "brisc2025_test_00001_gl_ax_t1.jpg",
+        "task": "classification",
+        "split": "test",
+        "index": "00001",
+        "tumor_code": "gl",
+        "tumor_label": "glioma",
+        "plane_code": "ax",
+        "plane_label": "axial",
+        "sequence": "T1",
+        "is_mask": "False",
+        "linked_image": "",
+        "width": "512",
+        "height": "512",
+        "file_size_bytes": "25826",
+        "sha256": "b513a83f68e486f45159b004d356782e782840145321511f99dd38399251b6d7"
+      },
+      {
+        "relative_path": "segmentation_task\\test\\images\\brisc2025_test_00001_gl_ax_t1.jpg",
+        "filename": "brisc2025_test_00001_gl_ax_t1.jpg",
+        "task": "segmentation",
+        "split": "test",
+        "index": "00001",
+        "tumor_code": "gl",
+        "tumor_label": "glioma",
+        "plane_code": "ax",
+        "plane_label": "axial",
+        "sequence": "T1",
+        "is_mask": "False",
+        "linked_image": "",
+        "width": "512",
+        "height": "512",
+        "file_size_bytes": "25826",
+        "sha256": "b513a83f68e486f45159b004d356782e782840145321511f99dd38399251b6d7"
+      },
+      {
+        "relative_path": "segmentation_task\\test\\masks\\brisc2025_test_00001_gl_ax_t1.png",
+        "filename": "brisc2025_test_00001_gl_ax_t1.png",
+        "task": "segmentation",
+        "split": "test",
+        "index": "00001",
+        "tumor_code": "gl",
+        "tumor_label": "glioma",
+        "plane_code": "ax",
+        "plane_label": "axial",
+        "sequence": "T1",
+        "is_mask": "True",
+        "linked_image": "segmentation_task\\test\\images\\brisc2025_test_00001_gl_ax_t1.jpg",
+        "width": "512",
+        "height": "512",
+        "file_size_bytes": "1346",
+        "sha256": "b845c30192064e29c0ce59750a6ab0930b7839006e13c26f0fc6a6b83d142c52"
+      }
+    ]
+  },
+  "manifest_vs_zip": {
+    "rows": 15586,
+    "path_not_in_zip": 0,
+    "size_mismatch": 0,
+    "sha_mismatch": 0,
+    "matched": 15586,
+    "zip_media_not_in_manifest": 0
+  },
+  "decode": {
+    "checked": 15586,
+    "broken": 0,
+    "broken_files": [],
+    "per_folder": {
+      "classification_task/test/glioma (ok)": 254,
+      "classification_task/test/meningioma (ok)": 306,
+      "classification_task/test/no_tumor (ok)": 140,
+      "classification_task/test/pituitary (ok)": 300,
+      "classification_task/train/glioma (ok)": 1147,
+      "classification_task/train/meningioma (ok)": 1329,
+      "classification_task/train/no_tumor (ok)": 1067,
+      "classification_task/train/pituitary (ok)": 1457,
+      "segmentation_task/test/images (ok)": 860,
+      "segmentation_task/test/masks (ok)": 860,
+      "segmentation_task/train/images (ok)": 3933,
+      "segmentation_task/train/masks (ok)": 3933
+    },
+    "size_mode_counts": [
+      {
+        "w": 512,
+        "h": 512,
+        "mode": "L",
+        "ext": "jpg",
+        "count": 5702
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "mode": "L",
+        "ext": "png",
+        "count": 4504
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 3683
+      },
+      {
+        "w": 369,
+        "h": 369,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 363
+      },
+      {
+        "w": 216,
+        "h": 369,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 354
+      },
+      {
+        "w": 225,
+        "h": 225,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 35
+      },
+      {
+        "w": 256,
+        "h": 256,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 32
+      },
+      {
+        "w": 256,
+        "h": 256,
+        "mode": "L",
+        "ext": "jpg",
+        "count": 30
+      },
+      {
+        "w": 256,
+        "h": 256,
+        "mode": "L",
+        "ext": "png",
+        "count": 30
+      },
+      {
+        "w": 187,
+        "h": 369,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 21
+      },
+      {
+        "w": 202,
+        "h": 369,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 19
+      },
+      {
+        "w": 442,
+        "h": 442,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 18
+      },
+      {
+        "w": 225,
+        "h": 225,
+        "mode": "L",
+        "ext": "png",
+        "count": 15
+      },
+      {
+        "w": 210,
+        "h": 369,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 12
+      },
+      {
+        "w": 236,
+        "h": 236,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 11
+      },
+      {
+        "w": 455,
+        "h": 500,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 10
+      },
+      {
+        "w": 554,
+        "h": 554,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 10
+      },
+      {
+        "w": 201,
+        "h": 251,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 10
+      },
+      {
+        "w": 200,
+        "h": 223,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 8
+      },
+      {
+        "w": 212,
+        "h": 237,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 8
+      },
+      {
+        "w": 210,
+        "h": 240,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 8
+      },
+      {
+        "w": 341,
+        "h": 395,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 8
+      },
+      {
+        "w": 442,
+        "h": 442,
+        "mode": "L",
+        "ext": "png",
+        "count": 8
+      },
+      {
+        "w": 213,
+        "h": 237,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 6
+      },
+      {
+        "w": 455,
+        "h": 500,
+        "mode": "L",
+        "ext": "png",
+        "count": 5
+      },
+      {
+        "w": 554,
+        "h": 554,
+        "mode": "L",
+        "ext": "png",
+        "count": 5
+      },
+      {
+        "w": 201,
+        "h": 251,
+        "mode": "L",
+        "ext": "png",
+        "count": 5
+      },
+      {
+        "w": 257,
+        "h": 307,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 228,
+        "h": 221,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 528,
+        "h": 581,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 295,
+        "h": 394,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 219,
+        "h": 234,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 206,
+        "h": 249,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 530,
+        "h": 526,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 472,
+        "h": 546,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 441,
+        "h": 427,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 507,
+        "h": 605,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 591,
+        "h": 650,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 300,
+        "h": 345,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 291,
+        "h": 340,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 318,
+        "h": 354,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 315,
+        "h": 341,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 278,
+        "h": 306,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 312,
+        "h": 401,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 300,
+        "h": 412,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 205,
+        "h": 251,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 204,
+        "h": 249,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 323,
+        "h": 342,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 369,
+        "h": 398,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 216,
+        "h": 216,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 351,
+        "h": 398,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 341,
+        "h": 372,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 273,
+        "h": 326,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 305,
+        "h": 337,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 304,
+        "h": 410,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 208,
+        "h": 243,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 341,
+        "h": 377,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 200,
+        "h": 252,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 480,
+        "h": 480,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 491,
+        "h": 624,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 224,
+        "h": 219,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 200,
+        "h": 235,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 209,
+        "h": 241,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 211,
+        "h": 239,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 215,
+        "h": 234,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 314,
+        "h": 358,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 214,
+        "h": 216,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 214,
+        "h": 235,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 213,
+        "h": 236,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 224,
+        "h": 216,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 338,
+        "h": 345,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 262,
+        "h": 308,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 306,
+        "h": 306,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 374,
+        "h": 370,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 201,
+        "h": 207,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 286,
+        "h": 356,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 290,
+        "h": 342,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 366,
+        "h": 395,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 313,
+        "h": 393,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 330,
+        "h": 355,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 367,
+        "h": 395,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 315,
+        "h": 315,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 289,
+        "h": 354,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 238,
+        "h": 212,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 212,
+        "h": 238,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 630,
+        "h": 423,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 252,
+        "h": 303,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 239,
+        "h": 224,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 416,
+        "h": 395,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 402,
+        "h": 396,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 343,
+        "h": 367,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 411,
+        "h": 396,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 234,
+        "h": 216,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 232,
+        "h": 261,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 645,
+        "h": 439,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 217,
+        "h": 232,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 722,
+        "h": 690,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 239,
+        "h": 248,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 226,
+        "h": 214,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 485,
+        "h": 510,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 474,
+        "h": 474,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 4
+      },
+      {
+        "w": 200,
+        "h": 223,
+        "mode": "L",
+        "ext": "png",
+        "count": 4
+      },
+      {
+        "w": 212,
+        "h": 237,
+        "mode": "L",
+        "ext": "png",
+        "count": 4
+      },
+      {
+        "w": 210,
+        "h": 240,
+        "mode": "L",
+        "ext": "png",
+        "count": 4
+      },
+      {
+        "w": 341,
+        "h": 395,
+        "mode": "L",
+        "ext": "png",
+        "count": 4
+      },
+      {
+        "w": 213,
+        "h": 237,
+        "mode": "L",
+        "ext": "png",
+        "count": 3
+      },
+      {
+        "w": 534,
+        "h": 674,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 300,
+        "h": 258,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 314,
+        "h": 195,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 200,
+        "h": 236,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 215,
+        "h": 220,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 440,
+        "h": 278,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 540,
+        "h": 568,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 290,
+        "h": 339,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 369,
+        "h": 395,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 352,
+        "h": 322,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 257,
+        "h": 248,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 174,
+        "h": 230,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 206,
+        "h": 245,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 1149,
+        "h": 1019,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 221,
+        "h": 228,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 250,
+        "h": 270,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 513,
+        "h": 522,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 230,
+        "h": 241,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 202,
+        "h": 223,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 552,
+        "h": 527,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 298,
+        "h": 354,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 180,
+        "h": 218,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 374,
+        "h": 456,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 450,
+        "h": 446,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 306,
+        "h": 365,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 1275,
+        "h": 1427,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 226,
+        "h": 223,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 825,
+        "h": 993,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 300,
+        "h": 359,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 264,
+        "h": 336,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 254,
+        "h": 325,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 272,
+        "h": 331,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 257,
+        "h": 320,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 503,
+        "h": 369,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 507,
+        "h": 362,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 497,
+        "h": 320,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 329,
+        "h": 314,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 507,
+        "h": 340,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 226,
+        "h": 212,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 420,
+        "h": 264,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 209,
+        "h": 225,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 229,
+        "h": 223,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 233,
+        "h": 218,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 200,
+        "h": 210,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 733,
+        "h": 781,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 236,
+        "h": 269,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 360,
+        "h": 378,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 470,
+        "h": 432,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 400,
+        "h": 400,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 685,
+        "h": 681,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 202,
+        "h": 202,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 1280,
+        "h": 1280,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 721,
+        "h": 903,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 1365,
+        "h": 1365,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 201,
+        "h": 210,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 502,
+        "h": 502,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 940,
+        "h": 900,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 900,
+        "h": 741,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 2
+      },
+      {
+        "w": 257,
+        "h": 307,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 228,
+        "h": 221,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 528,
+        "h": 581,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 295,
+        "h": 394,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 219,
+        "h": 234,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 206,
+        "h": 249,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 530,
+        "h": 526,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 472,
+        "h": 546,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 441,
+        "h": 427,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 507,
+        "h": 605,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 591,
+        "h": 650,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 300,
+        "h": 345,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 291,
+        "h": 340,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 318,
+        "h": 354,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 315,
+        "h": 341,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 278,
+        "h": 306,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 312,
+        "h": 401,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 300,
+        "h": 412,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 205,
+        "h": 251,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 204,
+        "h": 249,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 323,
+        "h": 342,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 369,
+        "h": 398,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 216,
+        "h": 216,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 351,
+        "h": 398,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 341,
+        "h": 372,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 273,
+        "h": 326,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 305,
+        "h": 337,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 304,
+        "h": 410,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 208,
+        "h": 243,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 341,
+        "h": 377,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 200,
+        "h": 252,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 480,
+        "h": 480,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 491,
+        "h": 624,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 224,
+        "h": 219,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 200,
+        "h": 235,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 209,
+        "h": 241,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 211,
+        "h": 239,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 215,
+        "h": 234,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 314,
+        "h": 358,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 214,
+        "h": 216,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 214,
+        "h": 235,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 213,
+        "h": 236,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 224,
+        "h": 216,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 338,
+        "h": 345,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 262,
+        "h": 308,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 306,
+        "h": 306,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 374,
+        "h": 370,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 201,
+        "h": 207,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 286,
+        "h": 356,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 290,
+        "h": 342,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 366,
+        "h": 395,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 313,
+        "h": 393,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 330,
+        "h": 355,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 367,
+        "h": 395,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 315,
+        "h": 315,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 289,
+        "h": 354,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 238,
+        "h": 212,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 212,
+        "h": 238,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 630,
+        "h": 423,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 252,
+        "h": 303,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 239,
+        "h": 224,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 416,
+        "h": 395,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 402,
+        "h": 396,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 343,
+        "h": 367,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 411,
+        "h": 396,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 234,
+        "h": 216,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 232,
+        "h": 261,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 645,
+        "h": 439,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 217,
+        "h": 232,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 722,
+        "h": 690,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 239,
+        "h": 248,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 226,
+        "h": 214,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 485,
+        "h": 510,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 474,
+        "h": 474,
+        "mode": "L",
+        "ext": "png",
+        "count": 2
+      },
+      {
+        "w": 236,
+        "h": 280,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 262,
+        "h": 244,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 504,
+        "h": 488,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 528,
+        "h": 528,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 229,
+        "h": 280,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 251,
+        "h": 273,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 230,
+        "h": 274,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 201,
+        "h": 244,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 237,
+        "h": 248,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 217,
+        "h": 248,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 253,
+        "h": 239,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 230,
+        "h": 235,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 233,
+        "h": 243,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 233,
+        "h": 210,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 236,
+        "h": 226,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 236,
+        "h": 216,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 236,
+        "h": 240,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 255,
+        "h": 236,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 232,
+        "h": 216,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 652,
+        "h": 600,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 469,
+        "h": 470,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 236,
+        "h": 221,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 236,
+        "h": 220,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 224,
+        "h": 223,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 236,
+        "h": 294,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 500,
+        "h": 500,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 456,
+        "h": 501,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 233,
+        "h": 228,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 236,
+        "h": 223,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 236,
+        "h": 232,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 717,
+        "h": 717,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 278,
+        "h": 280,
+        "mode": "RGB",
+        "ext": "jpg",
+        "count": 1
+      },
+      {
+        "w": 534,
+        "h": 674,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 300,
+        "h": 258,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 314,
+        "h": 195,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 200,
+        "h": 236,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 215,
+        "h": 220,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 440,
+        "h": 278,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 540,
+        "h": 568,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 290,
+        "h": 339,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 369,
+        "h": 395,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 352,
+        "h": 322,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 257,
+        "h": 248,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 174,
+        "h": 230,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 206,
+        "h": 245,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 1149,
+        "h": 1019,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 221,
+        "h": 228,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 250,
+        "h": 270,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 513,
+        "h": 522,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 230,
+        "h": 241,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 202,
+        "h": 223,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 552,
+        "h": 527,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 298,
+        "h": 354,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 180,
+        "h": 218,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 374,
+        "h": 456,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 450,
+        "h": 446,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 306,
+        "h": 365,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 1275,
+        "h": 1427,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 226,
+        "h": 223,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 825,
+        "h": 993,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 300,
+        "h": 359,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 264,
+        "h": 336,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 254,
+        "h": 325,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 272,
+        "h": 331,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 257,
+        "h": 320,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 503,
+        "h": 369,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 507,
+        "h": 362,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 497,
+        "h": 320,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 329,
+        "h": 314,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 507,
+        "h": 340,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 226,
+        "h": 212,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 420,
+        "h": 264,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 209,
+        "h": 225,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 229,
+        "h": 223,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 360,
+        "h": 378,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 470,
+        "h": 432,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 400,
+        "h": 400,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 685,
+        "h": 681,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 202,
+        "h": 202,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 1280,
+        "h": 1280,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 721,
+        "h": 903,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 1365,
+        "h": 1365,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 201,
+        "h": 210,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 502,
+        "h": 502,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 940,
+        "h": 900,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      },
+      {
+        "w": 900,
+        "h": 741,
+        "mode": "L",
+        "ext": "png",
+        "count": 1
+      }
+    ],
+    "distinct_size_mode_ext_combos": 325,
+    "distinct_wh_by_folder": {
+      "classification_task/train": 167,
+      "classification_task/test": 101,
+      "segmentation_task/train/images": 124,
+      "segmentation_task/test/images": 99
+    }
+  },
+  "duplicates": {
+    "distinct_sha256": 10726,
+    "files_in_duplicate_groups": 9639,
+    "segmentation_image_hash_also_in_classification": 4793
+  },
+  "segmentation_pairing": {
+    "file_counts_by_split": {
+      "test": {
+        "images": 860,
+        "masks": 860
+      },
+      "train": {
+        "images": 3933,
+        "masks": 3933
+      }
+    },
+    "per_split": {
+      "test": {
+        "images": 860,
+        "masks": 860,
+        "paired": 860,
+        "images_without_mask": 0,
+        "masks_without_image": 0,
+        "images_without_mask_names": [],
+        "masks_without_image_names": [],
+        "extension_mismatch_pairs": 0,
+        "extension_mismatch_examples": [],
+        "duplicate_stems_images": 0,
+        "duplicate_stems_masks": 0,
+        "extension_counts": {
+          "image:jpg": 860,
+          "mask:png": 860
+        },
+        "image_mask_size_mismatch": 0,
+        "image_mask_size_mismatch_examples": []
+      },
+      "train": {
+        "images": 3933,
+        "masks": 3933,
+        "paired": 3933,
+        "images_without_mask": 0,
+        "masks_without_image": 0,
+        "images_without_mask_names": [],
+        "masks_without_image_names": [],
+        "extension_mismatch_pairs": 0,
+        "extension_mismatch_examples": [],
+        "duplicate_stems_images": 0,
+        "duplicate_stems_masks": 0,
+        "extension_counts": {
+          "image:jpg": 3933,
+          "mask:png": 3933
+        },
+        "image_mask_size_mismatch": 0,
+        "image_mask_size_mismatch_examples": []
+      }
+    }
+  },
+  "empty_masks": {
+    "per_split_class": {
+      "test/glioma": {
+        "total": 254,
+        "empty": 0
+      },
+      "test/meningioma": {
+        "total": 306,
+        "empty": 0
+      },
+      "test/pituitary": {
+        "total": 300,
+        "empty": 0
+      },
+      "train/glioma": {
+        "total": 1147,
+        "empty": 0
+      },
+      "train/meningioma": {
+        "total": 1329,
+        "empty": 0
+      },
+      "train/pituitary": {
+        "total": 1457,
+        "empty": 0
+      }
+    },
+    "empty_stems_per_split_class": {}
+  },
+  "mask_value_summary": {
+    "by_mode_and_category": [
+      {
+        "mode": "L",
+        "category": "non-binary (grey levels present)",
+        "count": 4793
+      }
+    ],
+    "n_unique_values_distribution": {
+      "10": 2,
+      "11": 12,
+      "12": 101,
+      "13": 397,
+      "14": 1043,
+      "15": 1710,
+      "16": 1436,
+      "17": 89,
+      "18": 3
+    },
+    "max_value_distribution": {
+      "255": 4793
+    }
+  },
+  "naming": {
+    "classification": {
+      "non_matching_names": 0,
+      "non_matching_examples": []
+    },
+    "segmentation": {
+      "non_matching_names": 0,
+      "non_matching_examples": []
+    },
+    "field_counts": {
+      "classification:ext": {
+        "jpg": 6000
+      },
+      "classification:sequence": {
+        "t1": 6000
+      },
+      "classification:split": {
+        "test": 1000,
+        "train": 5000
+      },
+      "classification:tumor_code": {
+        "gl": 1401,
+        "me": 1635,
+        "no": 1207,
+        "pi": 1757
+      },
+      "classification:view": {
+        "ax": 1993,
+        "co": 1981,
+        "sa": 2026
+      },
+      "segmentation:ext": {
+        "jpg": 4793,
+        "png": 4793
+      },
+      "segmentation:sequence": {
+        "t1": 9586
+      },
+      "segmentation:split": {
+        "test": 1720,
+        "train": 7866
+      },
+      "segmentation:tumor_code": {
+        "gl": 2802,
+        "me": 3270,
+        "pi": 3514
+      },
+      "segmentation:view": {
+        "ax": 3178,
+        "co": 3246,
+        "sa": 3162
+      }
+    },
+    "index_range_by_task_split": {
+      "classification/test": {
+        "min": 1,
+        "max": 1000,
+        "distinct": 1000,
+        "count": 1000
+      },
+      "classification/train": {
+        "min": 1,
+        "max": 5000,
+        "distinct": 5000,
+        "count": 5000
+      },
+      "segmentation/test": {
+        "min": 1,
+        "max": 1000,
+        "distinct": 860,
+        "count": 1720
+      },
+      "segmentation/train": {
+        "min": 1,
+        "max": 5000,
+        "distinct": 3933,
+        "count": 7866
+      }
+    },
+    "folder_or_split_vs_filename_mismatch": 0,
+    "folder_or_split_vs_filename_mismatch_examples": []
+  },
+  "classification_counts": {
+    "test/glioma": 254,
+    "test/meningioma": 306,
+    "test/no_tumor": 140,
+    "test/pituitary": 300,
+    "train/glioma": 1147,
+    "train/meningioma": 1329,
+    "train/no_tumor": 1067,
+    "train/pituitary": 1457
+  }
+}

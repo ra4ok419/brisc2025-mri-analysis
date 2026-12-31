@@ -1,0 +1,78 @@
+{
+  "tumor_vs_no_tumor_threshold": 0.06484152376651726,
+  "n_val": 611,
+  "n_test": 281,
+  "val": {
+    "macro_f1": 0.9875177636066247,
+    "recall_glioma": 0.9757575757575757,
+    "recall_meningioma": 0.9823529411764705,
+    "recall_pituitary": 1.0,
+    "recall_no_tumor": 0.9886363636363636,
+    "auroc_ovr_macro": 0.9993580335205564,
+    "auroc_tumor_vs_no_tumor": 1.0,
+    "tumor_sens_at_thr": 1.0,
+    "tumor_spec_at_thr": 0.9431818181818182
+  },
+  "test": {
+    "macro_f1": 0.7723851975142852,
+    "recall_glioma": 0.9318181818181818,
+    "recall_meningioma": 0.9402985074626866,
+    "recall_pituitary": 0.36046511627906974,
+    "recall_no_tumor": 1.0,
+    "auroc_ovr_macro": 0.9790726598962181,
+    "auroc_tumor_vs_no_tumor": 0.9995850622406639,
+    "tumor_sens_at_thr": 0.995850622406639,
+    "tumor_spec_at_thr": 0.95
+  },
+  "test_ci95": {
+    "macro_f1": [
+      0.7272465985348334,
+      0.8147709783253672
+    ],
+    "recall_glioma": [
+      0.8816176470588235,
+      0.9777777777777777
+    ],
+    "recall_meningioma": [
+      0.8805970149253731,
+      0.9856159420289855
+    ],
+    "recall_pituitary": [
+      0.2635051169590643,
+      0.4642897727272726
+    ],
+    "recall_no_tumor": [
+      1.0,
+      1.0
+    ],
+    "auroc_ovr_macro": [
+      0.9688540763834429,
+      0.9872244287714581
+    ],
+    "auroc_tumor_vs_no_tumor": [
+      0.9983349087172696,
+      1.0
+    ],
+    "tumor_sens_at_thr": [
+      0.9854166666666666,
+      1.0
+    ],
+    "tumor_spec_at_thr": [
+      0.8702314165497896,
+      1.0
+    ]
+  },
+  "test_by_plane": {
+    "sagittal": {
+      "macro_f1": 0.7723851975142852,
+      "recall_glioma": 0.9318181818181818,
+      "recall_meningioma": 0.9402985074626866,
+      "recall_pituitary": 0.36046511627906974,
+      "recall_no_tumor": 1.0,
+      "auroc_ovr_macro": 0.9790726598962181,
+      "auroc_tumor_vs_no_tumor": 0.9995850622406639,
+      "tumor_sens_at_thr": 0.995850622406639,
+      "tumor_spec_at_thr": 0.95
+    }
+  }
+}
