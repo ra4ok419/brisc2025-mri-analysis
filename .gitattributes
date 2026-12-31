@@ -2,9 +2,8 @@
 *.md text eol=lf
 *.py text eol=lf
 *.yml text eol=lf
-# Self-contained HTML reports (3 MB and 2 MB): keep them out of GitHub language stats
-outputs/report.html linguist-generated
-outputs/report_simple.html linguist-generated
+# Generated HTML (reports 3 MB + 2 MB, builder fragments 1.5 MB + 0.6 MB): keep out of GitHub language stats
+outputs/*.html linguist-generated
 # Images are binary
 *.png binary
 *.npy binary
