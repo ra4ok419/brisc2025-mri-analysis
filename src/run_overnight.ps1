@@ -1,7 +1,7 @@
 # Overnight grid, priority order, resumable: finished runs (metrics.json present) are skipped, interrupted runs continue
 # from last.pt, one failing run never stops the loop.  Start:  powershell -ExecutionPolicy Bypass -File src\run_overnight.ps1
-# Log: runs\overnight_log.csv (run, stage, exit_code, duration_s, started); per-run stdout/stderr: runs\logs\
-param([int]$Epochs = 30, [string]$Out = "runs", [string]$Data = "data_clean", [string[]]$Extra = @())
+# Log: outputs\runs\overnight_log.csv (run, stage, exit_code, duration_s, started); per-run stdout/stderr: outputs\runs\logs\
+param([int]$Epochs = 30, [string]$Out = "outputs\runs", [string]$Data = "data_clean", [string[]]$Extra = @())
 $ErrorActionPreference = "Continue"
 $env:HF_HUB_DISABLE_XET = "1"
 $env:PYTHONWARNINGS = "ignore"

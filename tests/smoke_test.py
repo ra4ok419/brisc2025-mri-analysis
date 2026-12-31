@@ -7,6 +7,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import pytest
+import torch
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
@@ -83,6 +85,11 @@ def main():
             r = ev.compare([out / "A_f0_0"], [out / "C_f0_0"]) if m == "A" else ev.compare([out / "B_f0_0"], [out / "C_f0_0"])
             print("compare vs C", m, json.dumps(r)[:300])
     print("SMOKE OK")
+
+
+@pytest.mark.skipif(not torch.cuda.is_available(), reason="GPU smoke test: needs CUDA")
+def test_smoke_cuda():
+    main()
 
 
 if __name__ == "__main__":

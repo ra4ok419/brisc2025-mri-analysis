@@ -20,6 +20,8 @@ from data import MRIDataset, get_reference, load_manifest, make_splits, worker_i
 from models import build_model, total_loss
 from metrics import summarize
 
+ROOT = Path(__file__).resolve().parents[1]  # project root, so defaults work from any folder
+
 
 def get_args(argv=None):
     p = argparse.ArgumentParser()
@@ -37,8 +39,8 @@ def get_args(argv=None):
     p.add_argument("--no-pretrained", action="store_true")
     p.add_argument("--no-amp", action="store_true")
     p.add_argument("--workers", type=int, default=4)
-    p.add_argument("--data", default="data_clean")
-    p.add_argument("--out", default="runs")
+    p.add_argument("--data", default=str(ROOT / "data_clean"))
+    p.add_argument("--out", default=str(ROOT / "outputs" / "runs"))
     p.add_argument("--n-boot", type=int, default=500)
     p.add_argument("--resume", action="store_true", help="continue from <run>/last.pt if it exists")
     p.add_argument("--force", action="store_true", help="retrain even if metrics.json already exists")

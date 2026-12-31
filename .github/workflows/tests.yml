@@ -1,0 +1,22 @@
+name: tests
+
+on: [push, pull_request]
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      # CPU-only CI: torch comes from the CPU index; the +cu124 pins in requirements.txt are replaced by the CPU build
+      - name: Install dependencies
+        run: |
+          grep -vE '^(torch|torchvision)==' requirements.txt > /tmp/requirements-ci.txt
+          pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r /tmp/requirements-ci.txt
+      # No dataset and no GPU here: the GPU smoke test skips itself without CUDA
+      - name: Run tests
+        run: pytest -q

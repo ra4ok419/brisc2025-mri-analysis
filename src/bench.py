@@ -1,4 +1,5 @@
 """Timing on real data: N training batches (+ data-loading-only speed) per model.  python src/bench.py [--n 20] [--workers 4]"""
+from pathlib import Path
 import argparse
 import time
 
@@ -10,16 +11,18 @@ from data import MRIDataset, get_reference, load_manifest, make_splits, worker_i
 from models import build_model, total_loss
 from train import opt_step
 
+ROOT = Path(__file__).resolve().parents[1]  # project root, so defaults work from any folder
+
 ap = argparse.ArgumentParser()
 ap.add_argument("--n", type=int, default=20)
 ap.add_argument("--workers", type=int, default=4)
 ap.add_argument("--bs", type=int, default=8)
-ap.add_argument("--data", default="data_clean")
+ap.add_argument("--data", default=str(ROOT / "data_clean"))
 a = ap.parse_args()
 if __name__ == "__main__":
     df = load_manifest(a.data)
     tr, va, _, _ = make_splits(df, 0)
-    ref = get_reference(tr, a.data, "runs/_cache")
+    ref = get_reference(tr, a.data, str(ROOT / "outputs" / "runs" / "_cache"))
     for name in "ABC":
         t = tr[tr.mask_path != ""].reset_index(drop=True) if name == "B" else tr
         ds = MRIDataset(t, a.data, 512, train=True, ref=ref)

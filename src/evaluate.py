@@ -1,8 +1,8 @@
 """Evaluate a run (predictions.csv + metrics.json) or compare runs (paired bootstrap, McNemar, Wilcoxon, Holm).
 
-  python src/evaluate.py --run runs/C_f0_0 [--data data_clean] [--n-boot 500]
-  python src/evaluate.py --run runs/C_f0_0 --mask-brain      # shortcut sanity check: only background visible
-  python src/evaluate.py --compare --a runs/A_f0_0 runs/A_f0_1 --b runs/C_f0_0 runs/C_f0_1   (paired by order)
+  python src/evaluate.py --run outputs/runs/C_f0_0 [--data data_clean] [--n-boot 500]
+  python src/evaluate.py --run outputs/runs/C_f0_0 --mask-brain      # shortcut sanity check: only background visible
+  python src/evaluate.py --compare --a outputs/runs/A_f0_0 outputs/runs/A_f0_1 --b outputs/runs/C_f0_0 outputs/runs/C_f0_1   (paired by order)
 """
 import argparse
 import json
@@ -17,6 +17,8 @@ from torch.utils.data import DataLoader
 from data import MRIDataset, load_manifest, make_splits, worker_init
 from metrics import CLASSES, NO_TUMOR, bootstrap_ci, dice_iou, hd95, holm, summarize, threshold_at_spec
 from models import build_model
+
+ROOT = Path(__file__).resolve().parents[1]  # project root, so defaults work from any folder
 
 
 def make_eval_loader(df, root, img_size, bs, workers, ref, device="cuda", mask_brain=False, persistent=False):
@@ -177,7 +179,7 @@ def compare(dirs_a, dirs_b, n_boot=2000, seed=0):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--run")
-    ap.add_argument("--data", default="data_clean")
+    ap.add_argument("--data", default=str(ROOT / "data_clean"))
     ap.add_argument("--n-boot", type=int, default=500)
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--compare", action="store_true")

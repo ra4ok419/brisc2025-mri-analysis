@@ -12,6 +12,8 @@ from PIL import Image
 
 from data import get_reference, load_manifest, preprocess
 
+ROOT = Path(__file__).resolve().parents[1]  # project root, so defaults work from any folder
+
 LO, HI = -3.0, 4.0
 DATA = REF = OUT = None
 
@@ -33,7 +35,7 @@ def _one(row):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default="data_clean")
+    ap.add_argument("--data", default=str(ROOT / "data_clean"))
     ap.add_argument("--out", required=True)
     ap.add_argument("--workers", type=int, default=8)
     a = ap.parse_args()
